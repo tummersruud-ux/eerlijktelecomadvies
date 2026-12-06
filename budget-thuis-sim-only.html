@@ -214,6 +214,19 @@ a.simlink{display:block;margin-top:12px;font-weight:600;font-size:14.5px;color:v
 @media (max-width:640px){.kaartjes.laders{grid-template-columns:1fr}}
 .kaartje.lader .kabel{margin:6px 0 14px}
 .waarschuwing{border:2px solid var(--ink);background:var(--card);padding:12px 16px;font-weight:700;font-size:17px;margin-top:22px}
+/* alle toestellen per prijsklasse (6-12-2026) */
+.alle-kop{margin-top:30px}
+.tl-lijst{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;margin:10px 0 30px}
+.tl-rij{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
+.tl-rij:first-child{border-top:0}
+.tl-rij .foto{margin:0}.tl-rij .foto img{height:76px}.tl-rij .foto figcaption{font-size:9.5px}
+.tl-naam{font-weight:700;margin:0;font-size:16.5px}.tl-naam a{color:var(--ink);text-decoration:none}.tl-naam a:hover{text-decoration:underline}
+.tl-oordeel{font-size:13px;color:var(--ink-soft);margin:3px 0 6px;line-height:1.4}
+.tl-opslag{font-size:13.5px;margin:0;display:flex;flex-wrap:wrap;gap:4px 14px}.tl-opslag a{color:var(--signal);white-space:nowrap;font-weight:600}
+.tl-knop{text-align:right}.tl-knop .go{white-space:nowrap}
+.tl-prijs{font-family:var(--mono);font-weight:600;font-size:18px;margin:0 0 6px;white-space:nowrap}.tl-prijs small{display:block;font-family:var(--body);font-size:12px;font-weight:400;color:var(--ink-soft)}
+.tl-knop .aff{display:block;font-size:11px;color:var(--ink-soft);margin-top:3px}
+@media (max-width:640px){.tl-rij{grid-template-columns:60px 1fr;gap:10px 12px}.tl-rij .foto img{height:64px}.tl-knop{grid-column:1 / -1;text-align:left;display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}.tl-prijs{margin:0}.tl-knop .aff{display:inline}}
 
 /* Netwerkpagina's (17-11-2026) */
 .netlabel{display:inline-block;font-family:var(--mono);font-weight:700;font-size:12.5px;letter-spacing:.04em;color:#fff;background:var(--k);padding:3px 9px;border-radius:4px;white-space:nowrap}
