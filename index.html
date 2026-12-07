@@ -331,6 +331,17 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
 <script data-goatcounter="https://eerlijktelecomadvies.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[data-aff]"):null;if(!a||!window.goatcounter||!window.goatcounter.count)return;var n=a.getAttribute("data-aff")||"link",p=location.pathname.replace(/^\/|\.html$/g,"")||"home";window.goatcounter.count({path:"klik/"+n.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"/"+p,title:"Klik naar "+n+" op "+p,event:true});},true);</script>
 <!-- /teller -->
+<style>
+/* Startknop 7-12-2026 (eigenaar "ja zet nieuwe knop online"): meteen zien wat we doen, hoe het werkt en waar je klikt */
+.hero .start-knop{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--signal);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:16px 26px;border-radius:12px;box-shadow:0 6px 18px rgba(11,110,91,.28)}
+.hero .start-knop:hover{background:#095443}
+.hero .zo-werkt{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:620px}
+.hero .zo-werkt li{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;line-height:1.35;color:var(--ink)}
+.hero .zo-werkt b{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--signal);color:var(--signal);display:grid;place-items:center;font-size:13.5px}
+.hero .eerlijk{margin-top:14px;font-size:13.5px;color:var(--ink-soft)}
+.hero .eerlijk a{color:var(--signal)}
+@media (max-width:820px){.hero{padding-top:28px}.hero .eyebrow{font-size:13px}.hero .lede{margin-top:12px;font-size:17px}.hero .start-knop{display:flex;justify-content:center;width:100%;margin-top:18px}.hero .zo-werkt{grid-template-columns:1fr;gap:8px;margin-top:18px}}
+</style>
 </head>
 <body>
 
@@ -353,9 +364,16 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
   <div class="wrap">
     <div class="hero-top">
       <div>
-        <p class="eyebrow">Sim only en internet thuis · prijzen van de aanbieders zelf</p>
-        <h1>Wij laten zien wat je <em>écht betaalt in 2&nbsp;jaar</em>.</h1>
-        <p class="lede">Een lage actieprijs zegt weinig: na de actie betaal je meer. Wij rekenen de hele looptijd mee, zodat je ziet wat een abonnement je echt kost.</p>
+        <p class="eyebrow">Onafhankelijk · gratis · prijzen van de aanbieders zelf</p>
+        <h1>Kijk wat bij jou past en wat je <em>écht betaalt in 2&nbsp;jaar</em>.</h1>
+        <p class="lede">Sim only, een telefoon of internet thuis: beantwoord een paar korte vragen en je ziet de goedkoopste bovenaan.</p>
+        <a class="start-knop" href="#kiezen" data-goatcounter-click="home-start-knop">Kijk wat bij jou past <span aria-hidden="true">→</span></a>
+        <ol class="zo-werkt" aria-label="Zo werkt het">
+          <li><b>1</b><span>Vertel wat je zoekt</span></li>
+          <li><b>2</b><span>Wij rekenen 2 jaar mee, ook de prijs na de actie</span></li>
+          <li><b>3</b><span>Je sluit af bij de aanbieder of winkel zelf</span></li>
+        </ol>
+        <p class="eerlijk">De volgorde is altijd op prijs, nooit op wat wij verdienen. <a href="affiliate-beleid.html">Zo verdienen wij</a></p>
       </div>
       <figure class="foto-blok"><img src="fotos/samen-op-de-bank.jpg" alt="Twee mensen op de bank kijken samen naar een telefoon" width="1400" height="934" fetchpriority="high">
 <!-- AUTO:VOORBEELD (gemaakt door _bouw/maak.py uit data/prijzen.json; niet met de hand aanpassen) -->
@@ -823,7 +841,7 @@ function label(st,v){
 
 // De vraag bij een stap: kop, uitleg en groepen knoppen.
 function vraag(st,S){
-  if(st==='voor')return{kop:'Voor wie is het?',sub:'Sim only, verlengen, een telefoon, internet thuis of mobiel en internet samen: na een paar korte vragen zie je wat je echt betaalt, de goedkoopste bovenaan.',groepen:[{soort:'twee',lijst:[
+  if(st==='voor')return{kop:'Voor wie is het?',sub:'Sim only, verlengen, een telefoon, internet thuis of mobiel en internet samen: kies hieronder en je bent in een paar stappen klaar.',groepen:[{soort:'twee',lijst:[
     {w:'p',t:'Voor mezelf of mijn gezin',s:'Particulier, prijzen met btw',ico:I.huis},
     {w:'z',t:'Voor mijn bedrijf',s:'Zakelijk, ook als zzp’er',ico:I.werk}]}]};
   if(st==='wat')return{kop:'Wat zoek je?',sub:'Kies er één. Je kunt altijd een stap terug. Buitenland en je nummer houden zie je bij de uitkomst.',groepen:[{soort:'twee',lijst:[
