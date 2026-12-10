@@ -998,7 +998,7 @@ function simUit(S){
   }else{
     if(eigen.length)h+='<p class="kh-kop">'+(verl?'Wat een abonnement bij '+esc(naam)+' nu kost':esc(hoofd(prefBij(pref))))+': '+eigen.length+(eigen.length===1?' bundel':' bundels')+'</p>'+lijstHtml(eigen,lt);
     else h+='<p class="sh-melding">'+esc(hoofd(prefBij(pref)))+' zagen we geen bundel in deze groep'+(lt!==24?' met deze looptijd':'')+(bel==='ja'?' met onbeperkt bellen':'')+'. Kies een andere hoeveelheid internet, of kijk hieronder bij de andere aanbieders.</p>';
-    if(verl)h+='<div class="sh-melding"><b>Verlengen regel je bij '+esc(naam)+' zelf.</b> Wat '+esc(naam)+' jou bij verlengen aanbiedt, kan anders zijn dan deze prijzen voor nieuwe klanten. Leg het aanbod ernaast.</div>';
+    if(verl)h+='<div class="sh-melding"><b>Verlengen regel je bij '+esc(naam)+' zelf.</b> Wat '+esc(naam)+' jou bij verlengen aanbiedt, kan anders zijn dan deze prijzen voor nieuwe klanten. Leg het aanbod ernaast. <a href="nummerbehoud-en-verlengen.html">Zo verleng je per aanbieder →</a></div>';
     if(rest.length){
       var vs='';
       if(eigen.length&&rest[0].k.tot<eigen[0].k.tot)vs=esc(rest[0].r.a+' '+rest[0].r.n)+' is '+heel(eigen[0].k.tot-rest[0].k.tot)+' goedkoper '+termijn(lt)+' dan de goedkoopste '+esc(prefBij(pref))+'.';
@@ -1417,7 +1417,7 @@ teken();
 
 <footer>
   <div class="wrap">
-    <p class="fnav" style="display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 14px;font-size:14px"><a href="sim-only.html">Alle sim only-bundels</a><a href="telefoons.html">Telefoons</a><a href="smartwatches.html">Smartwatches</a><a href="internet-thuis.html">Internet thuis</a><a href="verschillen-sim-only.html">Verschillen tussen aanbieders</a><a href="sim-only-uitleg.html">Uitleg sim only</a><a href="telefoonabonnement-kind.html">Abonnement voor je kind</a><a href="op-welk-netwerk-zit.html">Op welk netwerk zit …?</a><a href="welke-aanbieder-past-bij-jou.html">Welke aanbieder past bij jou?</a><a href="zakelijk-sim-only.html">Zakelijk sim only</a><a href="index.html#werkwijze">Zo werken wij</a></p>
+    <p class="fnav" style="display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 14px;font-size:14px"><a href="sim-only.html">Alle sim only-bundels</a><a href="telefoons.html">Telefoons</a><a href="smartwatches.html">Smartwatches</a><a href="internet-thuis.html">Internet thuis</a><a href="verschillen-sim-only.html">Verschillen tussen aanbieders</a><a href="sim-only-uitleg.html">Uitleg sim only</a><a href="nummerbehoud-en-verlengen.html">Overstappen en verlengen</a><a href="telefoonabonnement-kind.html">Abonnement voor je kind</a><a href="op-welk-netwerk-zit.html">Op welk netwerk zit …?</a><a href="welke-aanbieder-past-bij-jou.html">Welke aanbieder past bij jou?</a><a href="zakelijk-sim-only.html">Zakelijk sim only</a><a href="index.html#werkwijze">Zo werken wij</a></p>
     <p class="disc"><strong>Affiliate-vermelding:</strong> deze site kan links bevatten waarvoor wij een vergoeding ontvangen als je via ons een abonnement afsluit of iets koopt. Dat kost jou niets extra en beïnvloedt onze volgorde niet. Als Amazon-partner verdienen wij aan in aanmerking komende aankopen. Deze links zijn herkenbaar aan de aanduiding "affiliate link".</p>
     <div class="fbot">
       <!-- BEWERK 6: vul je eigen gegevens en paginalinks in -->
