@@ -270,6 +270,12 @@ footer{background:#1D2A35}
 /* Officiele logo's van aanbieders met een partnerprogramma (alleen uit hun bannerbibliotheek, 21-11-2026) */
 img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 0 4px;border-radius:4px}
 /* /AUTO:STIJL */
+/* Verder lezen (11-12-2026, experiment E2 stap 2: gewone links voor Google) */
+.verder-lezen{margin:32px 0 8px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.verder-lezen .vl-kop{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 6px}
+.verder-lezen ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px}
+.verder-lezen a{display:block;padding:8px 0;color:var(--signal);font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:rgba(11,110,91,.35);text-underline-offset:3px}
+@media (max-width:820px){.verder-lezen ul{grid-template-columns:1fr}.verder-lezen a{padding:10px 0}}
 </style>
 <!-- teller -->
 <script data-goatcounter="https://eerlijktelecomadvies.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -407,6 +413,17 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
   <p><a class="go" href="sim-only.html#keuzehulp">Zie wat je in 2 jaar betaalt →</a> <a class="go" href="sim-only-uitleg.html">Meer uitleg →</a></p>
   <p class="uitleg-kort">Alles van de sim only-pagina's van de aanbieders zelf, gezien op 8 december 2026. Aanbieders veranderen dit soms zonder aankondiging; wij kijken het elke week na. Geen koopadvies.</p>
 
+  <!-- BEWERK: blok 'Verder lezen' (11-12-2026, experiment E2 stap 2): gewone tekstlinks naar verwante pagina's -->
+  <nav class="verder-lezen" aria-label="Verder lezen">
+    <p class="vl-kop">Verder lezen</p>
+    <ul>
+      <li><a href="sim-only.html">Sim only vergelijken over 2 jaar</a></li>
+      <li><a href="sim-only-onbeperkt-bellen.html">Sim only met onbeperkt bellen</a></li>
+      <li><a href="op-welk-netwerk-zit.html">Op welk netwerk zit jouw aanbieder?</a></li>
+      <li><a href="nummerbehoud-en-verlengen.html">Overstappen met je eigen nummer, of verlengen?</a></li>
+      <li><a href="welke-aanbieder-past-bij-jou.html">Welke aanbieder past bij jou?</a></li>
+    </ul>
+  </nav>
 </article>
 
 <footer>
