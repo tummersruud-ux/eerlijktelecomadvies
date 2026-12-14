@@ -884,6 +884,8 @@ function vraag(st,S){
     {w:'sim',t:'Een nieuw sim only-abonnement',s:'Bellen en internet op je eigen telefoon. Overstappen kan met je eigen nummer',ico:I.sim},
     {w:'verleng',t:'Mijn abonnement verlengen',s:'Je blijft bij je eigen aanbieder',ico:I.verleng},
     {w:'tel',t:'Een nieuwe telefoon',s:'Los toestel, prijs per winkel. Daarna kun je er een sim only bij zoeken',ico:I.tel},
+    // Ruud 14-12: "had je ook al de pagina van abonnement icm met telefoon? ik zie deze niet terug in de keuze opties"
+    {w:'telab',t:'Een telefoon met abonnement',s:'Toestel en abonnement samen: wat betaal je in 2 jaar, en wat los kopen met sim only kost',ico:I.tel,href:'telefoon-met-abonnement.html'},
     {w:'thuis',t:'Internet thuis',s:'Met of zonder tv en vast bellen',ico:I.wifi},
     {w:'samen',t:'Mobiel en internet thuis samen',s:'Bij één aanbieder, met de korting die je dan krijgt',ico:I.samen}]}]};
   if(st==='pk')return{kop:'Wat wil je thuis?',sub:'Dan tellen we mobiel en internet thuis bij dezelfde aanbieder bij elkaar op, met de korting die je daar dan krijgt.',groepen:[{soort:'twee',lijst:[
@@ -930,7 +932,7 @@ function vraag(st,S){
 }
 function opties(v){var l=[];(v?v.groepen:[]).forEach(function(g){l=l.concat(g.lijst)});return l}
 function knop(o){
-  return '<button type="button" data-w="'+esc(o.w)+'"'+(o.uit?' disabled':'')+(o.breed?' class="breed"':'')+(o.k?' style="--k:'+o.k+';--kt:'+o.kt+'"':'')+'>'
+  return '<button type="button" '+(o.href?'data-href="'+esc(o.href)+'"':'data-w="'+esc(o.w)+'"')+(o.uit?' disabled':'')+(o.breed?' class="breed"':'')+(o.k?' style="--k:'+o.k+';--kt:'+o.kt+'"':'')+'>'
     +(o.ico?ico(o.ico):'')+(o.img?'<img src="'+esc(o.img)+'" alt="" height="22" loading="lazy">':'')
     +'<strong>'+esc(o.t)+'</strong>'+(o.gb?'<b class="kh-gb">'+esc(o.gb)+'</b>':'')+(o.s?'<span class="sh-s">'+esc(o.s)+'</span>':'')+'</button>';
 }
@@ -1119,7 +1121,7 @@ function telLijst(){
   });
   ks.sort(function(a,b){return (a.lo===null?1e9:a.lo)-(b.lo===null?1e9:b.lo)});
   var gbNaam='';GBF.forEach(function(x){if(x[0]===fGb)gbNaam=x[1]});var klNaam='';KLF.forEach(function(x){if(x[0]===fKl)klNaam=x[1]});
-  var h='<h2 tabindex="-1">Welke telefoon zoek je?</h2><p class="kh-sub">Kies wat je wilt uitgeven, een merk en hoeveel opslag je wilt. Per toestel zie je de laagste prijs bij de winkels die wij volgen. Klik op een opslag voor de prijs per winkel. Wil je er een abonnement bij? Kies een toestel; daarna zoek je er in één klik een sim only bij en zie je wat beide samen in 2 jaar kosten. Een telefoon mét abonnement bij KPN, naast los kopen, zie je op <a href="telefoons.html#abonnement">Telefoons: los kopen of met abonnement?</a></p>'
+  var h='<h2 tabindex="-1">Welke telefoon zoek je?</h2><p class="kh-sub">Kies wat je wilt uitgeven, een merk en hoeveel opslag je wilt. Per toestel zie je de laagste prijs bij de winkels die wij volgen. Klik op een opslag voor de prijs per winkel. Wil je er een abonnement bij? Kies een toestel; daarna zoek je er in één klik een sim only bij en zie je wat beide samen in 2 jaar kosten. Een telefoon mét abonnement bij KPN, Odido of Vodafone, naast los kopen met sim only, zie je op <a href="telefoon-met-abonnement.html">Telefoon met abonnement of los kopen?</a></p>'
     +'<p class="sh-tus">Prijs</p>'+rij('kl','Prijs',KLF,fKl)
     +'<p class="sh-tus">Merk</p>'+rij('merk','Merk',[['','Alle merken']].concat(ms.map(function(m){return[m,m]})),fMerk)
     +'<p class="sh-tus">Opslag</p>'+rij('gb','Opslag',GBF,fGb)
@@ -1212,6 +1214,7 @@ $('kiezen').addEventListener('click',function(e){
   var b=e.target.closest?e.target.closest('button'):null;
   if(!b||b.closest('#sh-thuis'))return;
   var S=lees();
+  if(b.hasAttribute('data-href')){location.href=b.getAttribute('data-href');return}
   if(b.hasAttribute('data-w')){var st=stappen(S);zet(S.slice(0,Math.min(S.length,st.length)).concat([b.getAttribute('data-w')]))}
   else if(b.hasAttribute('data-terug')){var n=+b.getAttribute('data-terug');if(S[1]==='tel'&&n===2&&S.length>2)fMerk=S[2];zet(S.slice(0,n))}
   else if(b.hasAttribute('data-naar')){if(b.hasAttribute('data-telkeus'))TELKEUS=LAATSTTEL;zet(b.getAttribute('data-naar').split('/'))}
