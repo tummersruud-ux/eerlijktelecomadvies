@@ -807,6 +807,8 @@ function fmt(x){var d=Math.abs(x-Math.round(x))<0.005?0:2;return '€ '+x.toLoca
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function ico(p){return '<span class="kh-ico" aria-hidden="true"><svg viewBox="0 0 24 24">'+p+'</svg></span>'}
 var I={
+  kind:'<circle cx="12" cy="7.5" r="3"/><path d="M6.5 20v-3a5.5 5.5 0 0 1 11 0v3"/>',
+  horloge:'<rect x="7" y="6.5" width="10" height="11" rx="3"/><path d="M9 6.5l.7-3h4.6l.7 3M9 17.5l.7 3h4.6l.7-3M12 9.5V12l1.6 1.2"/>',
   huis:'<path d="M4 11.5L12 5l8 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/>',
   werk:'<rect x="3.5" y="7.5" width="17" height="12" rx="2.5"/><path d="M9 7.5V5.8a1.3 1.3 0 0 1 1.3-1.3h3.4A1.3 1.3 0 0 1 15 5.8v1.7"/><path d="M3.5 12.5h17"/>',
   sim:'<path d="M8 3.5h6.5l4 4V19a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 19V5A1.5 1.5 0 0 1 8 3.5z"/><rect x="9.5" y="11" width="5.5" height="6" rx="1"/>',
@@ -879,13 +881,16 @@ function label(st,v){
 function vraag(st,S){
   if(st==='voor')return{kop:'Voor wie is het?',sub:'Sim only, verlengen, een telefoon, internet thuis of mobiel en internet samen: kies hieronder en je bent in een paar stappen klaar.',groepen:[{soort:'twee',lijst:[
     {w:'p',t:'Voor mezelf of mijn gezin',s:'Particulier, prijzen met btw',ico:I.huis},
-    {w:'z',t:'Voor mijn bedrijf',s:'Zakelijk, ook als zzp’er',ico:I.werk}]}]};
+    {w:'z',t:'Voor mijn bedrijf',s:'Zakelijk, ook als zzp’er',ico:I.werk},
+    // Ruud 14-12: "kind pagina en smart watch pagina zie ik ook niet?"
+    {w:'kind',t:'Voor mijn kind',s:'Kinderabonnement of gewone bundel: wat betaal je in 2 jaar',ico:I.kind,href:'telefoonabonnement-kind.html'}]}]};
   if(st==='wat')return{kop:'Wat zoek je?',sub:'Kies er één. Je kunt altijd een stap terug. Buitenland en je nummer houden zie je bij de uitkomst.',groepen:[{soort:'twee',lijst:[
     {w:'sim',t:'Een nieuw sim only-abonnement',s:'Bellen en internet op je eigen telefoon. Overstappen kan met je eigen nummer',ico:I.sim},
     {w:'verleng',t:'Mijn abonnement verlengen',s:'Je blijft bij je eigen aanbieder',ico:I.verleng},
     {w:'tel',t:'Een nieuwe telefoon',s:'Los toestel, prijs per winkel. Daarna kun je er een sim only bij zoeken',ico:I.tel},
     // Ruud 14-12: "had je ook al de pagina van abonnement icm met telefoon? ik zie deze niet terug in de keuze opties"
     {w:'telab',t:'Een telefoon met abonnement',s:'Toestel en abonnement samen: wat betaal je in 2 jaar, en wat los kopen met sim only kost',ico:I.tel,href:'telefoon-met-abonnement.html'},
+    {w:'watch',t:'Een smartwatch',s:'Prijzen per horloge, en wat een eigen nummer op je horloge kost',ico:I.horloge,href:'smartwatches.html'},
     {w:'thuis',t:'Internet thuis',s:'Met of zonder tv en vast bellen',ico:I.wifi},
     {w:'samen',t:'Mobiel en internet thuis samen',s:'Bij één aanbieder, met de korting die je dan krijgt',ico:I.samen}]}]};
   if(st==='pk')return{kop:'Wat wil je thuis?',sub:'Dan tellen we mobiel en internet thuis bij dezelfde aanbieder bij elkaar op, met de korting die je daar dan krijgt.',groepen:[{soort:'twee',lijst:[
