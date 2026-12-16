@@ -440,7 +440,7 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
 
   <div class="kh" id="keuzehulp">
     <h2>Waar gebruik jij je telefoon vooral voor?</h2>
-    <p class="kh-sub">Kies wat het meest op jou lijkt. Je ziet meteen wat je in 2 jaar betaalt, de goedkoopste bovenaan.</p>
+    <p class="kh-sub">Kies wat het meest op jou lijkt. Je ziet meteen wat je in 2 jaar betaalt, de goedkoopste bovenaan. <a href="index.html#werkwijze">Zo werken wij</a></p>
     <div class="kh-knoppen" role="group" aria-label="Hoeveel internet heb je nodig?">
       <button type="button" data-groep="weinig" aria-pressed="false" style="--k:#0F8A6C;--kt:#E2F3EC"><span class="kh-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5V16.5H5A1.5 1.5 0 0 1 3.5 15V7A1.5 1.5 0 0 1 5 5.5z"/><path d="M8 10h8M8 13h5"/></svg></span><strong>Appen en bellen</strong><b class="kh-gb">Rond 10 GB</b><span>WhatsApp, mail en af en toe iets opzoeken</span></button>
       <button type="button" data-groep="gemiddeld" aria-pressed="false" style="--k:#C2410C;--kt:#FFE9DA"><span class="kh-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V6.5l10-2.2v11.5"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15.8" r="2.5"/></svg></span><strong>Social en muziek</strong><b class="kh-gb">20 tot 30 GB</b><span>Instagram, TikTok en muziek onderweg</span></button>
@@ -546,7 +546,7 @@ function toon(){
       +'<div class="kh-wat">'+esc(r.net)+'-netwerk · '+esc(k.bel)+' bellen</div>'+((r.lab||[]).length?'<ul class="kh-lab" aria-label="Kenmerken">'+r.lab.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'')
       +'<div class="kh-bij">Bij '+esc(r.a)+' zie je: '+prijsBij(r)+'</div>'+(k.kvTekst?'<div class="kh-kvtekst">'+esc(k.kvTekst)+' <a href="'+k.kvBron+'" rel="nofollow noopener" target="_blank">bron</a></div>':'')+balk(k,r)+letop(r,k)+'</div>'
       +'<div class="kh-prijs">'+(k.kvMee?'<span class="kh-kvlabel">met jouw klantvoordeel</span>':'')+'<div class="kh-tot">'+k.totTxt.replace(' ',' ')+'<small>in 2 jaar</small></div><div class="kh-gem">gemiddeld '+k.gemTxt+' per maand</div>'
-      +'<a class="go" href="'+esc(r.href||r.url)+'" rel="'+(r.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(r.a)+'">Naar '+esc(r.a)+' →</a>'+(r.aff?'<span class="aff">affiliate link</span>':'')+'<span class="naar">naar '+esc(r.url.split('//')[1].split('/')[0].replace('www.',''))+'</span></div></div>';
+      +'<a class="go" href="'+esc(r.href||r.url)+'" rel="'+(r.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(r.a)+'">Naar '+esc(r.a)+' →</a>'+''+'<span class="naar">naar '+esc(r.url.split('//')[1].split('/')[0].replace('www.',''))+'</span></div></div>';
   }
   document.getElementById('kh-lijst').innerHTML=h+'<p class="kh-labuitleg"><a href="sim-only-uitleg.html">Wat betekenen deze labels? →</a></p>';
   var meer=document.getElementById('kh-meer');
@@ -595,7 +595,7 @@ function samen(){
       +(x.th.samen?'<div class="kh-wat">'+esc(x.th.samen)+'</div>':'')
       +'<span class="kh-letop">Let op: mits beschikbaar op jouw adres'+(x.th.net==='glasvezel'?' (alleen met glasvezel)':'')+'</span></div>'
       +'<div class="kh-prijs"><span class="kh-kvlabel">samen</span><div class="kh-tot">'+heel(x.tot)+'<small>in 2 jaar</small></div><div class="kh-gem">gemiddeld '+eur(x.tot/24)+' per maand</div>'
-      +'<a class="go" href="'+esc(x.th.href||x.th.check)+'" rel="'+(x.th.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(x.th.a)+' thuis">Check je adres bij '+esc(x.th.a)+' →</a>'+(x.th.aff?'<span class="aff">affiliate link</span>':'')+'</div></div>';
+      +'<a class="go" href="'+esc(x.th.href||x.th.check)+'" rel="'+(x.th.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(x.th.a)+' thuis">Check je adres bij '+esc(x.th.a)+' →</a>'+''+'</div></div>';
   });
   h+='<p class="kh-noot">Internet: het goedkoopste pakket bij die aanbieder; de snelheid staat erbij. Wil je een snellere verbinding, of weten wat er bij jou kan? Kijk bij <a href="internet-thuis.html#pakket='+pk+'">Internet thuis</a>. Internetprijzen nagekeken op 15 december 2026 op de websites van de aanbieders zelf.</p>';
   el.innerHTML=h;
@@ -653,7 +653,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij KPN zie je: € 22,50* per maand: dat is met KPN Internet thuis; zonder betaal je € 27,50</p>
       <p class="wat">Onbeperkt internet · onbeperkt bellen · tot 50 Mbit/s · KPN-netwerk</p>
       <p class="waarom">Tot 50 Mbit/s, voor € 11,56 per maand meer dan de goedkoopste. Gezien 15-12-2026: 'voorheen € 30,50, nu met korting € 27,50', ook na 24 maanden € 27,50 (8-12: € 28).</p>
-      <a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span>
+      <a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span>
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van KPN: Onbeperkt, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#1E8A3C" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/kpn.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em" fill="#16212B">Onbeperkt</text></svg>
@@ -664,7 +664,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij KPN zie je: € 22,50* per maand: dat is met KPN Internet thuis; zonder betaal je € 30,00</p>
       <p class="wat">Onbeperkt internet · onbeperkt bellen · tot 400 Mbit/s · KPN-netwerk</p>
       <p class="waarom">Tot 400 Mbit/s voor wie veel streamt of downloadt. Gezien 15-12-2026: 'voorheen € 36, nu met korting € 30', ook na 24 maanden € 30 (8-12: € 33,50).</p>
-      <a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span>
+      <a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span>
     </div>
   </div>
   <p class="uitleg-kort">Van de 11 aanbieders die wij vergelijken, hebben alleen Budget Thuis, KPN, Odido, Vodafone onbeperkt internet; de andere stoppen bij 40 tot 60 GB. Unlimited is in Nederland onbeperkt; in de rest van de EU geldt een maximum per maand (bijvoorbeeld 50 GB bij Odido Unlimited Start, 40 GB bij KPN Unlimited50). Niet elk unlimited abonnement heeft onbeperkt bellen: Vodafone Unlimited Start heeft 150 belminuten.</p>
@@ -688,7 +688,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 25,00</td>
             <td class="num">€ 25,00</td>
             <td class="num"><strong>€ 600</strong><span class="netwerk">gem. € 25,00 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="aff">affiliate link</span><span class="naar">naar odido.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="naar">naar odido.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="kpn-sim-only.html">KPN</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">Onbeperkt</text></svg></td>
@@ -697,7 +697,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 27,50</td>
             <td class="num">€ 27,50</td>
             <td class="num"><strong>€ 660</strong><span class="netwerk">gem. € 27,50 p/m</span></td>
-            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span></td>
+            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="vodafone-sim-only.html">Vodafone</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">Onbeperkt</text></svg></td>
@@ -715,7 +715,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 30,00</td>
             <td class="num">€ 30,00</td>
             <td class="num"><strong>€ 720</strong><span class="netwerk">gem. € 30,00 p/m</span></td>
-            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span></td>
+            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="odido-sim-only.html">Odido</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">Onbeperkt</text></svg></td>
@@ -724,7 +724,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 30,00</td>
             <td class="num">€ 30,00</td>
             <td class="num"><strong>€ 720</strong><span class="netwerk">gem. € 30,00 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="aff">affiliate link</span><span class="naar">naar odido.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="naar">naar odido.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="kpn-sim-only.html">KPN</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">Onbeperkt</text></svg></td>
@@ -733,7 +733,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 31,50</td>
             <td class="num">€ 31,50</td>
             <td class="num"><strong>€ 756</strong><span class="netwerk">gem. € 31,50 p/m</span></td>
-            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span></td>
+            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="vodafone-sim-only.html">Vodafone</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">Onbeperkt</text></svg></td>
@@ -751,7 +751,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 40,00</td>
             <td class="num">€ 40,00</td>
             <td class="num"><strong>€ 960</strong><span class="netwerk">gem. € 40,00 p/m</span></td>
-            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span></td>
+            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="vodafone-sim-only.html">Vodafone</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">Onbeperkt</text></svg></td>
@@ -778,7 +778,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij Simpel zie je: € 1,00 per maand de eerste 12 maanden, daarna € 7,50</p><p class="letop">Let op: 250 min bellen</p>
       <p class="wat">10 GB internet · 250 min bellen · tot 150 Mbit/s · Odido-netwerk</p>
       <p class="waarom">Let op: 250 min bellen. Snelheid tot 150 Mbit/s.</p>
-      <a class="go groot" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="aff">affiliate link</span><span class="naar">naar simpel.nl</span>
+      <a class="go groot" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span>
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van 50+ Mobiel: 10 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#D21F2B" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/50plus.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em" fill="#16212B">10 GB</text></svg>
@@ -789,7 +789,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij 50+ Mobiel zie je: € 2,50 per maand de eerste 12 maanden, daarna € 7,50</p>
       <p class="wat">10 GB internet · onbeperkt bellen · tot 350 Mbit/s · Vodafone-netwerk</p>
       <p class="waarom">Snelheid tot 350 Mbit/s.</p>
-      <a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="aff">affiliate link</span><span class="naar">naar 50plusmobiel.nl</span>
+      <a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span>
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van Youfone: 10 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#1E8A3C" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/youfone.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em" fill="#16212B">10 GB</text></svg>
@@ -800,7 +800,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij Youfone zie je: € 3,50 per maand de eerste 12 maanden, daarna € 9,00</p>
       <p class="wat">10 GB internet · onbeperkt bellen · KPN-netwerk</p>
       <p class="waarom"></p>
-      <a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="aff">affiliate link</span><span class="naar">naar youfone.nl</span>
+      <a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span>
     </div>
   </div>
     <div class="tablewrap">
@@ -814,7 +814,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 1,00<span class="netwerk">€ 1,00 de eerste 12 maanden</span></td>
             <td class="num">€ 7,50</td>
             <td class="num"><strong>€ 102</strong><span class="netwerk">gem. € 4,25 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="aff">affiliate link</span><span class="naar">naar simpel.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="50plus-mobiel-sim-only.html">50+ Mobiel</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 10 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">10 GB</text></svg></td>
@@ -823,7 +823,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 2,50<span class="netwerk">€ 2,50 de eerste 12 maanden</span></td>
             <td class="num">€ 7,50</td>
             <td class="num"><strong>€ 120</strong><span class="netwerk">gem. € 5,00 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="aff">affiliate link</span><span class="naar">naar 50plusmobiel.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="youfone-sim-only.html">Youfone</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 10 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">10 GB</text></svg></td>
@@ -832,7 +832,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 3,50<span class="netwerk">€ 3,50 de eerste 12 maanden</span></td>
             <td class="num">€ 9,00</td>
             <td class="num"><strong>€ 150</strong><span class="netwerk">gem. € 6,25 p/m</span></td>
-            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="aff">affiliate link</span><span class="naar">naar youfone.nl</span></td>
+            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="ben-sim-only.html">Ben</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 7,5 GB, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:31px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">7,5 GB</text></svg></td>
@@ -877,7 +877,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 9,00</td>
             <td class="num">€ 9,00</td>
             <td class="num"><strong>€ 216</strong><span class="netwerk">gem. € 9,00 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8483&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simyo.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simyo">Bekijk bij Simyo →</a><span class="aff">affiliate link</span><span class="naar">naar simyo.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8483&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simyo.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simyo">Bekijk bij Simyo →</a><span class="naar">naar simyo.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="odido-sim-only.html">Odido</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 10 GB, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">10 GB</text></svg></td>
@@ -886,7 +886,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 17,50</td>
             <td class="num">€ 17,50</td>
             <td class="num"><strong>€ 420</strong><span class="netwerk">gem. € 17,50 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="aff">affiliate link</span><span class="naar">naar odido.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="naar">naar odido.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="kpn-sim-only.html">KPN</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 10 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">10 GB</text></svg></td>
@@ -895,7 +895,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 19,50</td>
             <td class="num">€ 19,50</td>
             <td class="num"><strong>€ 468</strong><span class="netwerk">gem. € 19,50 p/m</span></td>
-            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span></td>
+            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="vodafone-sim-only.html">Vodafone</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 15 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">15 GB</text></svg></td>
@@ -922,7 +922,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij Simpel zie je: € 1,00 per maand de eerste 12 maanden, daarna € 10,00</p><p class="letop">Let op: 250 min bellen</p>
       <p class="wat">30 GB internet · 250 min bellen · tot 150 Mbit/s · Odido-netwerk</p>
       <p class="waarom">Let op: 250 min bellen. Snelheid tot 150 Mbit/s.</p>
-      <a class="go groot" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="aff">affiliate link</span><span class="naar">naar simpel.nl</span>
+      <a class="go groot" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span>
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van 50+ Mobiel: 25 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#D21F2B" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/50plus.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em" fill="#16212B">25 GB</text></svg>
@@ -933,7 +933,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij 50+ Mobiel zie je: € 2,50 per maand de eerste 12 maanden, daarna € 9,00</p>
       <p class="wat">25 GB internet · onbeperkt bellen · tot 350 Mbit/s · Vodafone-netwerk</p>
       <p class="waarom">Snelheid tot 350 Mbit/s.</p>
-      <a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="aff">affiliate link</span><span class="naar">naar 50plusmobiel.nl</span>
+      <a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span>
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van Youfone: 20 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#1E8A3C" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/youfone.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em" fill="#16212B">20 GB</text></svg>
@@ -944,7 +944,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij Youfone zie je: € 3,50 per maand de eerste 12 maanden, daarna € 10,00</p>
       <p class="wat">20 GB internet · onbeperkt bellen · KPN-netwerk</p>
       <p class="waarom"></p>
-      <a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="aff">affiliate link</span><span class="naar">naar youfone.nl</span>
+      <a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span>
     </div>
   </div>
     <div class="tablewrap">
@@ -958,7 +958,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 1,00<span class="netwerk">€ 1,00 de eerste 12 maanden</span></td>
             <td class="num">€ 10,00</td>
             <td class="num"><strong>€ 132</strong><span class="netwerk">gem. € 5,50 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="aff">affiliate link</span><span class="naar">naar simpel.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="50plus-mobiel-sim-only.html">50+ Mobiel</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 25 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">25 GB</text></svg></td>
@@ -967,7 +967,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 2,50<span class="netwerk">€ 2,50 de eerste 12 maanden</span></td>
             <td class="num">€ 9,00</td>
             <td class="num"><strong>€ 138</strong><span class="netwerk">gem. € 5,75 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="aff">affiliate link</span><span class="naar">naar 50plusmobiel.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="youfone-sim-only.html">Youfone</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 20 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">20 GB</text></svg></td>
@@ -976,7 +976,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 3,50<span class="netwerk">€ 3,50 de eerste 12 maanden</span></td>
             <td class="num">€ 10,00</td>
             <td class="num"><strong>€ 162</strong><span class="netwerk">gem. € 6,75 p/m</span></td>
-            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="aff">affiliate link</span><span class="naar">naar youfone.nl</span></td>
+            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="simyo-sim-only.html">Simyo</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 20 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">20 GB</text></svg></td>
@@ -985,7 +985,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 4,50<span class="netwerk">€ 4,50 de eerste 12 maanden</span></td>
             <td class="num">€ 12,00</td>
             <td class="num"><strong>€ 198</strong><span class="netwerk">gem. € 8,25 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8483&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simyo.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simyo">Bekijk bij Simyo →</a><span class="aff">affiliate link</span><span class="naar">naar simyo.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8483&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simyo.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simyo">Bekijk bij Simyo →</a><span class="naar">naar simyo.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="hollandsnieuwe-sim-only.html">hollandsnieuwe</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 20 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">20 GB</text></svg></td>
@@ -1021,7 +1021,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 19,50</td>
             <td class="num">€ 19,50</td>
             <td class="num"><strong>€ 468</strong><span class="netwerk">gem. € 19,50 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="aff">affiliate link</span><span class="naar">naar odido.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="naar">naar odido.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="kpn-sim-only.html">KPN</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 20 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">20 GB</text></svg></td>
@@ -1030,7 +1030,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 21,50</td>
             <td class="num">€ 21,50</td>
             <td class="num"><strong>€ 516</strong><span class="netwerk">gem. € 21,50 p/m</span></td>
-            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="aff">affiliate link</span><span class="naar">naar kpn.com</span></td>
+            <td><a class="go" href="https://glp8.net/c/?si=19860&amp;li=1846229&amp;wi=447744&amp;ws=sim-only&amp;dl=mobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="KPN">Bekijk bij KPN →</a><span class="naar">naar kpn.com</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="vodafone-sim-only.html">Vodafone</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 30 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">30 GB</text></svg></td>
@@ -1057,7 +1057,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij Simpel zie je: € 1,00 per maand de eerste 12 maanden, daarna € 11,00</p>
       <p class="wat">40 GB internet · onbeperkt bellen · tot 150 Mbit/s · Odido-netwerk</p>
       <p class="waarom">Snelheid tot 150 Mbit/s.</p>
-      <a class="go groot" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="aff">affiliate link</span><span class="naar">naar simpel.nl</span>
+      <a class="go groot" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span>
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van 50+ Mobiel: 40 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#D21F2B" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/50plus.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em" fill="#16212B">40 GB</text></svg>
@@ -1068,7 +1068,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij 50+ Mobiel zie je: € 2,50 per maand de eerste 12 maanden, daarna € 11,00</p>
       <p class="wat">40 GB internet · onbeperkt bellen · tot 350 Mbit/s · Vodafone-netwerk</p>
       <p class="waarom">Snelheid tot 350 Mbit/s.</p>
-      <a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="aff">affiliate link</span><span class="naar">naar 50plusmobiel.nl</span>
+      <a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span>
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van Youfone: 40 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#1E8A3C" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/youfone.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:32px;font-weight:700;letter-spacing:-.02em" fill="#16212B">40 GB</text></svg>
@@ -1079,7 +1079,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
       <p class="na">Bij Youfone zie je: € 3,50 per maand de eerste 12 maanden, daarna € 12,00</p>
       <p class="wat">40 GB internet · onbeperkt bellen · KPN-netwerk</p>
       <p class="waarom"></p>
-      <a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="aff">affiliate link</span><span class="naar">naar youfone.nl</span>
+      <a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span>
     </div>
   </div>
     <div class="tablewrap">
@@ -1093,7 +1093,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 1,00<span class="netwerk">€ 1,00 de eerste 12 maanden</span></td>
             <td class="num">€ 11,00</td>
             <td class="num"><strong>€ 144</strong><span class="netwerk">gem. € 6,00 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="aff">affiliate link</span><span class="naar">naar simpel.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="50plus-mobiel-sim-only.html">50+ Mobiel</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 40 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">40 GB</text></svg></td>
@@ -1102,7 +1102,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 2,50<span class="netwerk">€ 2,50 de eerste 12 maanden</span></td>
             <td class="num">€ 11,00</td>
             <td class="num"><strong>€ 162</strong><span class="netwerk">gem. € 6,75 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="aff">affiliate link</span><span class="naar">naar 50plusmobiel.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="youfone-sim-only.html">Youfone</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 40 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">40 GB</text></svg></td>
@@ -1111,7 +1111,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 3,50<span class="netwerk">€ 3,50 de eerste 12 maanden</span></td>
             <td class="num">€ 12,00</td>
             <td class="num"><strong>€ 186</strong><span class="netwerk">gem. € 7,75 p/m</span></td>
-            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="aff">affiliate link</span><span class="naar">naar youfone.nl</span></td>
+            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=sim-only&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="simyo-sim-only.html">Simyo</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 40 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">40 GB</text></svg></td>
@@ -1120,7 +1120,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
             <td class="num">€ 4,50<span class="netwerk">€ 4,50 de eerste 12 maanden</span></td>
             <td class="num">€ 16,00</td>
             <td class="num"><strong>€ 246</strong><span class="netwerk">gem. € 10,25 p/m</span></td>
-            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8483&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simyo.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simyo">Bekijk bij Simyo →</a><span class="aff">affiliate link</span><span class="naar">naar simyo.nl</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8483&amp;awinaffid=3154728&amp;clickref=sim-only&amp;ued=https%3A%2F%2Fwww.simyo.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simyo">Bekijk bij Simyo →</a><span class="naar">naar simyo.nl</span></td>
           </tr>
           <tr>
             <td class="prov"><a class="aanb" href="ben-sim-only.html">Ben</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 40 GB, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">40 GB</text></svg></td>

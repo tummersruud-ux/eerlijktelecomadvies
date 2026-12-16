@@ -504,7 +504,7 @@ var D={"toestellen": {"iphone-18-pro-max": {"naam": "iPhone 18 Pro Max", "foto":
 var GNAAM={weinig:'rond 10 GB',gemiddeld:'20 tot 30 GB',veel:'40 GB of meer',unlimited:'onbeperkt internet'};
 var tel=null,g='gemiddeld';
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function knop(href,rel,aff,tekst,wie){return '<a class="go" href="'+esc(href)+'" rel="'+esc(rel)+'" target="_blank" data-aff="'+esc(wie)+'">'+tekst+'</a>'+(aff?'<span class="aff">affiliate link</span>':'<span class="aff">gewone link, geen vergoeding</span>')}
+function knop(href,rel,aff,tekst,wie){return '<a class="go" href="'+esc(href)+'" rel="'+esc(rel)+'" target="_blank" data-aff="'+esc(wie)+'">'+tekst+'</a>'+''}
 function toon(){
   if(!tel) return;
   var t=D.toestellen[tel],rs=t.rijen[g],h='';
@@ -584,7 +584,7 @@ if(p.get('toestel')){var bt=document.querySelector('.ta-tel button[data-tel="'+p
   <p>Een abonnement met toestel loopt 2 jaar. Bij een sim only zit je soms korter vast; dat staat bij de aanbieder. Klantvoordeel (korting als je ook internet thuis hebt) tellen we hier niet mee.</p>
   <h2>Bronnen</h2>
   <ul class="th-bronnen"><li><b>KPN</b>: <a href="https://www.kpn.com/shop/mobiel/telefoons" rel="nofollow noopener" target="_blank">kpn.com</a>, gezien op 15 december 2026. Volgens KPN blijven de totale toestelkosten gelijk, ook als je een kleinere bundel kiest. Gezien bij de iPhone 17: met Unlimited400 en met 10 GB allebei € 984 in totaal. Het toestelkrediet komt van KPN Finance B.V.</li><li><b>Odido</b>: <a href="https://www.odido.nl/shop/alle-telefoons" rel="nofollow noopener" target="_blank">odido.nl</a>, gezien op 15 december 2026. Odido: &quot;De totale toestelprijs blijft altijd gelijk.&quot; Het toestelkrediet komt van Odido Finance bv.</li><li><b>Vodafone</b>: <a href="https://www.vodafone.nl/telefoon/alle-telefoons" rel="nofollow noopener" target="_blank">vodafone.nl</a>, gezien op 15 december 2026. Vodafone: &quot;De totale toestelprijs blijft altijd gelijk.&quot; Het toestelkrediet komt van Vodafone Financial Services B.V.</li><li><b>Winkels</b>: Coolblue, bol, MediaMarkt en Amazon, gezien op 15 december 2026.</li></ul>
-  <p class="uitleg-kort">Koop je via een link naar bol, Amazon of Coolblue, of via een sim only-link met "affiliate link", dan krijgen wij een vergoeding. Dat verandert niets aan de volgorde: die is altijd op prijs. Zie ons <a href="affiliate-beleid.html">affiliate-beleid</a>.</p>
+  <p class="uitleg-kort">Koop je via een link naar bol, Amazon of Coolblue, of sluit je via onze knop een sim only af, dan krijgen wij soms een vergoeding. Dat verandert niets aan de volgorde: die is altijd op prijs. Zie ons <a href="affiliate-beleid.html">affiliate-beleid</a>.</p>
 
   <!-- BEWERK: blok 'Verder lezen' (11-12-2026, experiment E2 stap 2): gewone tekstlinks naar verwante pagina's -->
   <nav class="verder-lezen" aria-label="Verder lezen">

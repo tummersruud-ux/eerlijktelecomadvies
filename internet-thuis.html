@@ -478,7 +478,7 @@ function toon(){
       +(r.los.length?'<details class="th-los"><summary>Extra’s en meer</summary><p>'+esc(r.los.join(' · '))+'</p></details>':'')
       +(k.letop.length?'<span class="kh-letop">Let op: '+esc(k.letop.join(' '))+'</span>':'')+'</div>'
       +'<div class="kh-prijs"><div class="kh-tot">'+k.totTxt+'<small>in 2 jaar</small></div><div class="kh-gem">gemiddeld '+k.gemTxt+' per maand</div>'
-      +'<a class="go" href="'+esc(r.href||r.check)+'" rel="'+(r.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(r.a)+' thuis">Check je adres bij '+esc(r.a)+' →</a>'+(r.aff?'<span class="aff">affiliate link</span>':'')+'<span class="naar">naar '+esc(r.check.split('//')[1].split('/')[0].replace('www.',''))+'</span></div></div>';
+      +'<a class="go" href="'+esc(r.href||r.check)+'" rel="'+(r.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(r.a)+' thuis">Check je adres bij '+esc(r.a)+' →</a>'+''+'<span class="naar">naar '+esc(r.check.split('//')[1].split('/')[0].replace('www.',''))+'</span></div></div>';
   }
   if(!rs.length) h='<p>Geen aanbieder in onze vergelijking heeft dit met deze snelheid. Kies een lagere snelheid of "Weet ik niet".</p>';
   document.getElementById('th-lijst').innerHTML=h;
