@@ -263,6 +263,14 @@ a.simlink{display:block;margin-top:12px;font-weight:600;font-size:14.5px;color:v
 .sterk .st{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--signal);border-radius:12px;padding:14px 16px}
 .sterk .st h3{margin:0 0 4px;font-size:16px}.sterk .st p{margin:0;font-size:14.5px;color:var(--ink-soft)}
 .st-min{margin:18px 0 6px;font-size:16px}.st-lijst{margin:0;padding-left:1.2em;line-height:1.55}
+
+/* Prijsverloop per aanbieder (17-12-2026) */
+.pvs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}
+.pv{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--signal);border-radius:12px;padding:14px 16px}
+.pv.pv-stil{border-left-color:var(--line)}
+.pv h3{margin:0 0 4px;font-size:16px}
+.pv .pv-nu{margin:0 0 6px;font-weight:600;font-size:14.5px}
+.pv ul{margin:0;padding-left:1.1em;font-size:14px;color:var(--ink-soft);line-height:1.5}
 /* AUTO:STIJL (gemaakt door _bouw/maak.py; vriendelijke stijl 17-11-2026) */
 :root{--paper:#FBF8F3;--ink:#1D2A35;--ink-soft:#5B6874;--signal:#0F8A6C;--signal-tint:#E2F3EC;--line:#ECE6DC;--zon:#FFD66B;--mono:"IBM Plex Sans","Segoe UI",system-ui,sans-serif}
 body{background:var(--paper)}
@@ -350,7 +358,7 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
 <script data-goatcounter="https://eerlijktelecomadvies.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[data-aff]"):null;if(!a||!window.goatcounter||!window.goatcounter.count)return;var n=a.getAttribute("data-aff")||"link",p=location.pathname.replace(/^\/|\.html$/g,"")||"home";window.goatcounter.count({path:"klik/"+n.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"/"+p,title:"Klik naar "+n+" op "+p,event:true});},true);</script>
 <!-- /teller -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Waar is Odido sterk in?", "acceptedAnswer": {"@type": "Answer", "text": "Een eigen mobiel netwerk; Ook buiten de EU; Snel internet: tot 1 Gbit/s; Voordeel met nog een Odido-abonnement op hetzelfde adres (mobiel of internet thuis). Dat staat op de site van Odido zelf; service en bereik testen wij niet."}}, {"@type": "Question", "name": "Op welk netwerk zit Odido?", "acceptedAnswer": {"@type": "Answer", "text": "Odido heeft een eigen mobiel netwerk, een van de drie in Nederland. Op zijn eigen site laat Odido de dekking van zijn netwerk zien."}}, {"@type": "Question", "name": "Wat kost Odido sim only?", "acceptedAnswer": {"@type": "Answer", "text": "De goedkoopste bundel van Odido die wij vergelijken is 10 GB: gemiddeld € 17,50 per maand over 2 jaar. Nagekeken op 15 december 2026 op odido.nl, inclusief btw."}}, {"@type": "Question", "name": "Is Odido de goedkoopste sim only?", "acceptedAnswer": {"@type": "Answer", "text": "Per hoeveelheid data: rond 10 GB plek 9 van 11; 20 tot 30 GB plek 8 van 10; unlimited plek 2 van 4. Dat gaat alleen over de prijs; de service of het bereik testen wij niet."}}, {"@type": "Question", "name": "Hoe snel is internet bij Odido?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Odido: 10 en 20 GB tot 300 Mbit/s; Unlimited Start tot 20 Mbit/s, Unlimited Basis tot 400 Mbit/s, Unlimited Snelst tot 1 Gbit/s."}}, {"@type": "Question", "name": "Werkt Odido in het buitenland?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Odido: Bundel geldt in de EU; onbeperkt: 60 GB (Start), 80 GB (Basis en Plus) of 100 GB (Snelst en Premium) per maand in de EU. Unlimited Plus, Snelst en Premium: data ook in Zwitserland, de VS en Turkije."}}, {"@type": "Question", "name": "Heeft Odido een dataplafond?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Odido: Geen dataplafond genoemd; wel zelf blokkades instellen in Mijn Odido (bijvoorbeeld internetten in het buitenland)."}}, {"@type": "Question", "name": "Kan ik bij Odido maandelijks opzeggen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Volgens de site van Odido kan het zo: 2 jaar; 1 jaar € 1 per maand extra; maandelijks opzegbaar € 2,50 per maand extra. Na de vaste looptijd kun je volgens de ACM altijd opzeggen, met hoogstens 1 maand opzegtermijn."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Waar is Odido sterk in?", "acceptedAnswer": {"@type": "Answer", "text": "Een eigen mobiel netwerk; Ook buiten de EU; Snel internet: tot 1 Gbit/s; Voordeel met nog een Odido-abonnement op hetzelfde adres (mobiel of internet thuis). Dat staat op de site van Odido zelf; service en bereik testen wij niet."}}, {"@type": "Question", "name": "Op welk netwerk zit Odido?", "acceptedAnswer": {"@type": "Answer", "text": "Odido heeft een eigen mobiel netwerk, een van de drie in Nederland. Op zijn eigen site laat Odido de dekking van zijn netwerk zien."}}, {"@type": "Question", "name": "Wat kost Odido sim only?", "acceptedAnswer": {"@type": "Answer", "text": "De goedkoopste bundel van Odido die wij vergelijken is 10 GB: gemiddeld € 17,50 per maand over 2 jaar. Nagekeken op 15 december 2026 op odido.nl, inclusief btw."}}, {"@type": "Question", "name": "Is Odido de goedkoopste sim only?", "acceptedAnswer": {"@type": "Answer", "text": "Per hoeveelheid data: rond 10 GB plek 9 van 11; 20 tot 30 GB plek 8 van 10; unlimited plek 2 van 4. Dat gaat alleen over de prijs; de service of het bereik testen wij niet."}}, {"@type": "Question", "name": "Hoe snel is internet bij Odido?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Odido: 10 en 20 GB tot 300 Mbit/s; Unlimited Start tot 20 Mbit/s, Unlimited Basis tot 400 Mbit/s, Unlimited Snelst tot 1 Gbit/s."}}, {"@type": "Question", "name": "Werkt Odido in het buitenland?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Odido: Bundel geldt in de EU; onbeperkt: 60 GB (Start), 80 GB (Basis en Plus) of 100 GB (Snelst en Premium) per maand in de EU. Unlimited Plus, Snelst en Premium: data ook in Zwitserland, de VS en Turkije."}}, {"@type": "Question", "name": "Heeft Odido een dataplafond?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Odido: Geen dataplafond genoemd; wel zelf blokkades instellen in Mijn Odido (bijvoorbeeld internetten in het buitenland)."}}, {"@type": "Question", "name": "Kan ik bij Odido maandelijks opzeggen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Volgens de site van Odido kan het zo: 2 jaar; 1 jaar € 1 per maand extra; maandelijks opzegbaar € 2,50 per maand extra. Na de vaste looptijd kun je volgens de ACM altijd opzeggen, met hoogstens 1 maand opzegtermijn."}}, {"@type": "Question", "name": "Zijn de prijzen van Odido onlangs veranderd?", "acceptedAnswer": {"@type": "Answer", "text": "Sinds 16 november hebben we de prijzen van Odido 6 keer nagekeken. In die tijd zagen we 5 veranderingen. De laatste: 15 december Unlimited Basis: € 33,50 → € 30,00; 15 december 20 GB: € 21,00 → € 19,50; 15 december 10 GB: € 19,00 → € 17,50."}}]}</script>
 </head>
 <body>
 
@@ -449,6 +457,32 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
       </table>
     </div>
 
+  <h2 id="verloop">Zo veranderden de prijzen van Odido</h2>
+  <p>Sinds 16 november hebben we de prijzen van Odido 6 keer nagekeken. In die tijd zagen we 5 veranderingen. Hieronder staat wat wij op die dagen op de site van Odido zagen. Dat is ons eigen overzicht: een actieprijs komt en gaat, en wat je na de actie betaalt, verandert ook.</p>
+  <div class="pvs">
+    <div class="pv pv-stil">
+      <h3>Unlimited Start</h3>
+      <p class="pv-nu">Nu: € 25,00 per maand</p>
+      <ul><li>Geen verandering sinds 16 november</li></ul>
+    </div>
+    <div class="pv">
+      <h3>Unlimited Basis</h3>
+      <p class="pv-nu">Nu: € 30,00 per maand</p>
+      <ul><li>2 december: nu € 30,00 (hoe lang staat er niet bij), normaal € 32,50 → € 33,50</li><li>15 december: € 33,50 → € 30,00</li></ul>
+    </div>
+    <div class="pv">
+      <h3>20 GB</h3>
+      <p class="pv-nu">Nu: € 19,50 per maand</p>
+      <ul><li>15 december: € 21,00 → € 19,50</li></ul>
+    </div>
+    <div class="pv">
+      <h3>10 GB</h3>
+      <p class="pv-nu">Nu: € 17,50 per maand</p>
+      <ul><li>8 december: nieuw, € 19,00</li><li>15 december: € 19,00 → € 17,50</li></ul>
+    </div>
+  </div>
+  <p class="uitleg-kort">Data: onze controles op 16 november, 24 november, 1 december, 2 december, 8 december, 15 december 2026, op odido.nl. Prijzen per maand bij 2 jaar, inclusief btw.</p>
+
   <h2 id="plek">Waar staat Odido in onze vergelijking?</h2>
   <p>Per hoeveelheid data: de goedkoopste bundel van Odido en zijn plek tussen de 11 aanbieders die wij vergelijken (elk met zijn goedkoopste bundel in die groep), gerekend over 2 jaar.</p>
   <div class="plekken">
@@ -528,6 +562,8 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
   <p>Volgens de site van Odido: Geen dataplafond genoemd; wel zelf blokkades instellen in Mijn Odido (bijvoorbeeld internetten in het buitenland).</p>
   <h3>Kan ik bij Odido maandelijks opzeggen?</h3>
   <p>Ja. Volgens de site van Odido kan het zo: 2 jaar; 1 jaar € 1 per maand extra; maandelijks opzegbaar € 2,50 per maand extra. Na de vaste looptijd kun je volgens de ACM altijd opzeggen, met hoogstens 1 maand opzegtermijn.</p>
+  <h3>Zijn de prijzen van Odido onlangs veranderd?</h3>
+  <p>Sinds 16 november hebben we de prijzen van Odido 6 keer nagekeken. In die tijd zagen we 5 veranderingen. De laatste: 15 december Unlimited Basis: € 33,50 → € 30,00; 15 december 20 GB: € 21,00 → € 19,50; 15 december 10 GB: € 19,00 → € 17,50.</p>
 
   <p class="uitleg-kort">Prijzen nagekeken op 15 december 2026, het netwerk op 17 november 2026, op <a href="https://www.odido.nl/mobiel-abonnement/sim-only" rel="nofollow noopener" target="_blank">odido.nl</a>, inclusief btw. "Goedkoopste" betekent: van de 11 aanbieders die wij vergelijken. Staat bij een actie niet hoe lang die geldt, dan rekenen we met de normale prijs. Prijzen veranderen vaak; kijk vóór je overstapt altijd de actuele prijs na bij Odido. De volgorde is altijd op prijs. Zie ons <a href="affiliate-beleid.html">affiliate-beleid</a>.</p>
 </article>

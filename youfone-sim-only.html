@@ -263,6 +263,14 @@ a.simlink{display:block;margin-top:12px;font-weight:600;font-size:14.5px;color:v
 .sterk .st{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--signal);border-radius:12px;padding:14px 16px}
 .sterk .st h3{margin:0 0 4px;font-size:16px}.sterk .st p{margin:0;font-size:14.5px;color:var(--ink-soft)}
 .st-min{margin:18px 0 6px;font-size:16px}.st-lijst{margin:0;padding-left:1.2em;line-height:1.55}
+
+/* Prijsverloop per aanbieder (17-12-2026) */
+.pvs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}
+.pv{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--signal);border-radius:12px;padding:14px 16px}
+.pv.pv-stil{border-left-color:var(--line)}
+.pv h3{margin:0 0 4px;font-size:16px}
+.pv .pv-nu{margin:0 0 6px;font-weight:600;font-size:14.5px}
+.pv ul{margin:0;padding-left:1.1em;font-size:14px;color:var(--ink-soft);line-height:1.5}
 /* AUTO:STIJL (gemaakt door _bouw/maak.py; vriendelijke stijl 17-11-2026) */
 :root{--paper:#FBF8F3;--ink:#1D2A35;--ink-soft:#5B6874;--signal:#0F8A6C;--signal-tint:#E2F3EC;--line:#ECE6DC;--zon:#FFD66B;--mono:"IBM Plex Sans","Segoe UI",system-ui,sans-serif}
 body{background:var(--paper)}
@@ -350,7 +358,7 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
 <script data-goatcounter="https://eerlijktelecomadvies.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[data-aff]"):null;if(!a||!window.goatcounter||!window.goatcounter.count)return;var n=a.getAttribute("data-aff")||"link",p=location.pathname.replace(/^\/|\.html$/g,"")||"home";window.goatcounter.count({path:"klik/"+n.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"/"+p,title:"Klik naar "+n+" op "+p,event:true});},true);</script>
 <!-- /teller -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Waar is Youfone sterk in?", "acceptedAnswer": {"@type": "Answer", "text": "Ook in het Verenigd Koninkrijk en Zwitserland; Voordeel met Internet (& TV) van Youfone; Flexibel: maandelijks opzeggen voor € 2 per maand extra; Bij de 3 goedkoopste bij rond 10 GB. Dat staat op de site van Youfone zelf; service en bereik testen wij niet."}}, {"@type": "Question", "name": "Op welk netwerk zit Youfone?", "acceptedAnswer": {"@type": "Answer", "text": "Youfone zit op het KPN-netwerk. Youfone schrijft op zijn eigen site dat je bij Youfone op het 5G-netwerk van KPN zit."}}, {"@type": "Question", "name": "Wat kost Youfone sim only?", "acceptedAnswer": {"@type": "Answer", "text": "De goedkoopste bundel van Youfone die wij vergelijken is 5 GB: gemiddeld € 5,75 per maand over 2 jaar (eerste 12 maanden € 3,50, daarna € 8,00). Nagekeken op 15 december 2026 op youfone.nl, inclusief btw."}}, {"@type": "Question", "name": "Is Youfone de goedkoopste sim only?", "acceptedAnswer": {"@type": "Answer", "text": "Per hoeveelheid data: rond 10 GB plek 3 van 11; 20 tot 30 GB plek 3 van 10; 40 GB of meer plek 3 van 7. Dat gaat alleen over de prijs; de service of het bereik testen wij niet."}}, {"@type": "Question", "name": "Hoe snel is internet bij Youfone?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Youfone: 5G tot 200 Mbit/s; 5G Extra Snel tot 300 Mbit/s voor € 1 per maand extra."}}, {"@type": "Question", "name": "Werkt Youfone in het buitenland?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Youfone: In de EU-zone gebruik je je gewone bundel; die zone telt ook het Verenigd Koninkrijk, Zwitserland, Noorwegen, IJsland, Liechtenstein, San Marino, Monaco en meer. Buiten de EU-zone heb je een Buiten EU Bundel nodig."}}, {"@type": "Question", "name": "Heeft Youfone een dataplafond?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Youfone: Dataplafond € 0,50 per maand."}}, {"@type": "Question", "name": "Kan ik bij Youfone maandelijks opzeggen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Volgens de site van Youfone kan het zo: 2 jaar; 1 jaar € 1 per maand extra; maandelijks opzegbaar € 2 per maand extra. Na de vaste looptijd kun je volgens de ACM altijd opzeggen, met hoogstens 1 maand opzegtermijn."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Waar is Youfone sterk in?", "acceptedAnswer": {"@type": "Answer", "text": "Ook in het Verenigd Koninkrijk en Zwitserland; Voordeel met Internet (& TV) van Youfone; Flexibel: maandelijks opzeggen voor € 2 per maand extra; Bij de 3 goedkoopste bij rond 10 GB. Dat staat op de site van Youfone zelf; service en bereik testen wij niet."}}, {"@type": "Question", "name": "Op welk netwerk zit Youfone?", "acceptedAnswer": {"@type": "Answer", "text": "Youfone zit op het KPN-netwerk. Youfone schrijft op zijn eigen site dat je bij Youfone op het 5G-netwerk van KPN zit."}}, {"@type": "Question", "name": "Wat kost Youfone sim only?", "acceptedAnswer": {"@type": "Answer", "text": "De goedkoopste bundel van Youfone die wij vergelijken is 5 GB: gemiddeld € 5,75 per maand over 2 jaar (eerste 12 maanden € 3,50, daarna € 8,00). Nagekeken op 15 december 2026 op youfone.nl, inclusief btw."}}, {"@type": "Question", "name": "Is Youfone de goedkoopste sim only?", "acceptedAnswer": {"@type": "Answer", "text": "Per hoeveelheid data: rond 10 GB plek 3 van 11; 20 tot 30 GB plek 3 van 10; 40 GB of meer plek 3 van 7. Dat gaat alleen over de prijs; de service of het bereik testen wij niet."}}, {"@type": "Question", "name": "Hoe snel is internet bij Youfone?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Youfone: 5G tot 200 Mbit/s; 5G Extra Snel tot 300 Mbit/s voor € 1 per maand extra."}}, {"@type": "Question", "name": "Werkt Youfone in het buitenland?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Youfone: In de EU-zone gebruik je je gewone bundel; die zone telt ook het Verenigd Koninkrijk, Zwitserland, Noorwegen, IJsland, Liechtenstein, San Marino, Monaco en meer. Buiten de EU-zone heb je een Buiten EU Bundel nodig."}}, {"@type": "Question", "name": "Heeft Youfone een dataplafond?", "acceptedAnswer": {"@type": "Answer", "text": "Volgens de site van Youfone: Dataplafond € 0,50 per maand."}}, {"@type": "Question", "name": "Kan ik bij Youfone maandelijks opzeggen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Volgens de site van Youfone kan het zo: 2 jaar; 1 jaar € 1 per maand extra; maandelijks opzegbaar € 2 per maand extra. Na de vaste looptijd kun je volgens de ACM altijd opzeggen, met hoogstens 1 maand opzegtermijn."}}, {"@type": "Question", "name": "Zijn de prijzen van Youfone onlangs veranderd?", "acceptedAnswer": {"@type": "Answer", "text": "Sinds 16 november hebben we de prijzen van Youfone 5 keer nagekeken. In die tijd zagen we 11 veranderingen. De laatste: 8 december 60 GB: nieuw; 8 december 50 GB: niet meer gezien; 8 december 5 GB: nieuw."}}]}</script>
 </head>
 <body>
 
@@ -467,6 +475,47 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
       </table>
     </div>
 
+  <h2 id="verloop">Zo veranderden de prijzen van Youfone</h2>
+  <p>Sinds 16 november hebben we de prijzen van Youfone 5 keer nagekeken. In die tijd zagen we 11 veranderingen. Hieronder staat wat wij op die dagen op de site van Youfone zagen. Dat is ons eigen overzicht: een actieprijs komt en gaat, en wat je na de actie betaalt, verandert ook.</p>
+  <div class="pvs">
+    <div class="pv">
+      <h3>5 GB</h3>
+      <p class="pv-nu">Nu: € 3,50 de eerste 12 maanden, daarna € 8,00</p>
+      <ul><li>8 december: nieuw, € 3,50 de eerste 12 maanden, daarna € 8,00</li></ul>
+    </div>
+    <div class="pv">
+      <h3>10 GB</h3>
+      <p class="pv-nu">Nu: € 3,50 de eerste 12 maanden, daarna € 9,00</p>
+      <ul><li>24 november: € 1,00 de eerste 9 maanden, daarna € 9,00 → € 1,00 de eerste 12 maanden, daarna € 9,00</li><li>8 december: € 1,00 de eerste 12 maanden, daarna € 9,00 → € 3,50 de eerste 12 maanden, daarna € 9,00</li></ul>
+    </div>
+    <div class="pv">
+      <h3>20 GB</h3>
+      <p class="pv-nu">Nu: € 3,50 de eerste 12 maanden, daarna € 10,00</p>
+      <ul><li>8 december: nieuw, € 3,50 de eerste 12 maanden, daarna € 10,00</li></ul>
+    </div>
+    <div class="pv">
+      <h3>30 GB</h3>
+      <p class="pv-nu">Nu: € 3,50 de eerste 12 maanden, daarna € 11,00</p>
+      <ul><li>24 november: € 1,00 de eerste 9 maanden, daarna € 11,50 → € 1,00 de eerste 12 maanden, daarna € 11,50</li><li>8 december: € 1,00 de eerste 12 maanden, daarna € 11,50 → € 3,50 de eerste 12 maanden, daarna € 11,00</li></ul>
+    </div>
+    <div class="pv">
+      <h3>40 GB</h3>
+      <p class="pv-nu">Nu: € 3,50 de eerste 12 maanden, daarna € 12,00</p>
+      <ul><li>24 november: € 1,00 de eerste 9 maanden, daarna € 13,00 → € 1,00 de eerste 12 maanden, daarna € 13,00</li><li>8 december: € 1,00 de eerste 12 maanden, daarna € 13,00 → € 3,50 de eerste 12 maanden, daarna € 12,00</li></ul>
+    </div>
+    <div class="pv">
+      <h3>60 GB</h3>
+      <p class="pv-nu">Nu: € 3,50 de eerste 12 maanden, daarna € 15,00</p>
+      <ul><li>8 december: nieuw, € 3,50 de eerste 12 maanden, daarna € 15,00</li></ul>
+    </div>
+    <div class="pv">
+      <h3>50 GB</h3>
+      <p class="pv-nu">Niet meer in de lijst van Youfone</p>
+      <ul><li>24 november: nieuw, € 1,00 de eerste 12 maanden, daarna € 16,00</li><li>8 december: niet meer gezien</li></ul>
+    </div>
+  </div>
+  <p class="uitleg-kort">Data: onze controles op 16 november, 24 november, 1 december, 8 december, 15 december 2026, op youfone.nl. Prijzen per maand bij 2 jaar, inclusief btw.</p>
+
   <h2 id="plek">Waar staat Youfone in onze vergelijking?</h2>
   <p>Per hoeveelheid data: de goedkoopste bundel van Youfone en zijn plek tussen de 11 aanbieders die wij vergelijken (elk met zijn goedkoopste bundel in die groep), gerekend over 2 jaar.</p>
   <div class="plekken">
@@ -546,6 +595,8 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
   <p>Volgens de site van Youfone: Dataplafond € 0,50 per maand.</p>
   <h3>Kan ik bij Youfone maandelijks opzeggen?</h3>
   <p>Ja. Volgens de site van Youfone kan het zo: 2 jaar; 1 jaar € 1 per maand extra; maandelijks opzegbaar € 2 per maand extra. Na de vaste looptijd kun je volgens de ACM altijd opzeggen, met hoogstens 1 maand opzegtermijn.</p>
+  <h3>Zijn de prijzen van Youfone onlangs veranderd?</h3>
+  <p>Sinds 16 november hebben we de prijzen van Youfone 5 keer nagekeken. In die tijd zagen we 11 veranderingen. De laatste: 8 december 60 GB: nieuw; 8 december 50 GB: niet meer gezien; 8 december 5 GB: nieuw.</p>
 
   <p class="uitleg-kort">Prijzen nagekeken op 15 december 2026, het netwerk op 17 november 2026, op <a href="https://www.youfone.nl/sim-only" rel="nofollow noopener" target="_blank">youfone.nl</a>, inclusief btw. "Goedkoopste" betekent: van de 11 aanbieders die wij vergelijken. Staat bij een actie niet hoe lang die geldt, dan rekenen we met de normale prijs. Prijzen veranderen vaak; kijk vóór je overstapt altijd de actuele prijs na bij Youfone. De volgorde is altijd op prijs. Zie ons <a href="affiliate-beleid.html">affiliate-beleid</a>.</p>
 </article>
