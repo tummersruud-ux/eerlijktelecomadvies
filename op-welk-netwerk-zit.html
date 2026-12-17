@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Op welk netwerk zit jouw provider? Alle 11 aanbieders (december 2026) — Eerlijk Telecomadvies</title>
-<meta name="description" content="Op welk netwerk zitten Simyo, Ben, hollandsnieuwe, Youfone, Lebara, Simpel, 50+ Mobiel en Budget Thuis? Per aanbieder het netwerk (KPN, Odido of Vodafone) met de bron op zijn eigen site. Nagekeken op 16 en 17 november 2026.">
+<title>Op welk netwerk zit jouw provider? En de goedkoopste per netwerk (december 2026) — Eerlijk Telecomadvies</title>
+<meta name="description" content="Op welk netwerk zitten Simyo, Ben, hollandsnieuwe, Youfone, Lebara, Simpel, 50+ Mobiel en Budget Thuis? Per aanbieder het netwerk (KPN, Odido of Vodafone) met de bron, en per netwerk de goedkoopste sim only over 2 jaar. Nagekeken op 15 december 2026.">
 <link rel="canonical" href="https://eerlijktelecomadvies.nl/op-welk-netwerk-zit.html">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -177,6 +177,60 @@ td.prov a.aanb:hover{color:var(--signal);border-bottom-color:var(--signal)}
 .snel a.go{white-space:nowrap}
 @media (max-width:820px){.kaartje .prijs{font-size:26px}}
 
+/* prijs per winkel (15-11-2026) */
+.winkels{margin:12px 0 6px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.w-kop{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);padding:8px 12px;margin:0;background:#F7F8F5;border-bottom:1px solid var(--line)}
+.winkels ul{list-style:none;margin:0;padding:0}
+.winkels li{border-top:1px solid var(--line);margin:0}
+.winkels li:first-child{border-top:none}
+.winkels a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;text-decoration:none;color:var(--ink);font-size:14.5px}
+.winkels a:hover{background:#F7F8F5}
+.winkels small{display:block;font-size:12px;color:var(--ink-soft);font-weight:400}
+.winkels strong{font-family:var(--mono);white-space:nowrap}
+.winkels li.beste a{background:var(--signal-tint)}
+.winkels li.beste span{font-weight:600;color:var(--signal)}
+.winkels li.uit a{opacity:.6}
+/* telefoons (gemaakt door _bouw/maak.py) */
+.kaartje.tel .kop{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:14px 0 6px}
+.testers{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.5}
+.testers li{margin:0 0 7px;padding:0}
+.testers a{color:var(--ink)}
+.kaartje.tel .voor,.kaartje.tel .tegen{font-size:14.5px;margin:8px 0 0}
+.kaartje.tel .tegen{margin-bottom:14px}
+.tweejaar{background:var(--paper);border-left:3px solid var(--signal);padding:10px 12px;margin:auto 0 14px;font-size:14.5px;line-height:1.45}
+.tweejaar strong{font-family:var(--mono);white-space:nowrap}
+.tweejaar span{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:4px}
+.uitgelicht .tweejaar{margin:14px 0}
+a.simlink{display:block;margin-top:12px;font-weight:600;font-size:14.5px;color:var(--signal)}
+/* productfoto's van bol (16-11-2026) */
+.foto{margin:0 0 12px;text-align:center}
+.foto img{display:block;margin:0 auto;height:170px;width:auto;max-width:100%;object-fit:contain}
+.foto figcaption{font-family:var(--mono);font-size:10.5px;color:var(--ink-soft);margin-top:4px}
+.foto.klein img{height:120px}
+.uitgelicht .foto.links{float:right;margin:0 0 10px 16px}
+.uitgelicht .foto.links img{height:140px}
+@media (max-width:560px){.uitgelicht .foto.links{float:none;margin:0 0 10px}}
+.lader-noot{font-size:13.5px;color:var(--ink-soft);margin:8px 0 0}
+.lader-noot a{color:var(--signal);font-weight:600}
+.kaartje.lader .wat{flex:1}
+.kaartjes.laders{grid-template-columns:repeat(2,1fr)}
+@media (max-width:640px){.kaartjes.laders{grid-template-columns:1fr}}
+.kaartje.lader .kabel{margin:6px 0 14px}
+.waarschuwing{border:2px solid var(--ink);background:var(--card);padding:12px 16px;font-weight:700;font-size:17px;margin-top:22px}
+/* alle toestellen per prijsklasse (6-12-2026) */
+.alle-kop{margin-top:30px}
+.tl-lijst{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;margin:10px 0 30px}
+.tl-rij{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
+.tl-rij:first-child{border-top:0}
+.tl-rij .foto{margin:0}.tl-rij .foto img{height:76px}.tl-rij .foto figcaption{font-size:9.5px}
+.tl-naam{font-weight:700;margin:0;font-size:16.5px}.tl-naam a{color:var(--ink);text-decoration:none}.tl-naam a:hover{text-decoration:underline}
+.tl-oordeel{font-size:13px;color:var(--ink-soft);margin:3px 0 6px;line-height:1.4}
+.tl-opslag{font-size:13.5px;margin:0;display:flex;flex-wrap:wrap;gap:4px 14px}.tl-opslag a{color:var(--signal);white-space:nowrap;font-weight:600}
+.tl-knop{text-align:right}.tl-knop .go{white-space:nowrap}
+.tl-prijs{font-family:var(--mono);font-weight:600;font-size:18px;margin:0 0 6px;white-space:nowrap}.tl-prijs small{display:block;font-family:var(--body);font-size:12px;font-weight:400;color:var(--ink-soft)}
+.tl-knop .aff{display:block;font-size:11px;color:var(--ink-soft);margin-top:3px}
+@media (max-width:640px){.tl-rij{grid-template-columns:60px 1fr;gap:10px 12px}.tl-rij .foto img{height:64px}.tl-knop{grid-column:1 / -1;text-align:left;display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}.tl-prijs{margin:0}.tl-knop .aff{display:inline}}
+
 /* Netwerkpagina's (17-11-2026) */
 .netlabel{display:inline-block;font-family:var(--mono);font-weight:700;font-size:12.5px;letter-spacing:.04em;color:#fff;background:var(--k);padding:3px 9px;border-radius:4px;white-space:nowrap}
 .tablewrap table.nettabel{width:100%;min-width:0;border-collapse:collapse;background:var(--card);margin-top:18px;box-shadow:0 8px 26px rgba(22,33,43,.08)}
@@ -285,7 +339,7 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
 <script data-goatcounter="https://eerlijktelecomadvies.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[data-aff]"):null;if(!a||!window.goatcounter||!window.goatcounter.count)return;var n=a.getAttribute("data-aff")||"link",p=location.pathname.replace(/^\/|\.html$/g,"")||"home";window.goatcounter.count({path:"klik/"+n.toLowerCase().replace(/[^a-z0-9]+/g,"-")+"/"+p,title:"Klik naar "+n+" op "+p,event:true});},true);</script>
 <!-- /teller -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welke mobiele netwerken zijn er in Nederland?", "acceptedAnswer": {"@type": "Answer", "text": "Nederland heeft drie mobiele netwerken: KPN, Odido en Vodafone. Alle andere aanbieders gebruiken een van die drie."}}, {"@type": "Question", "name": "Op welk netwerk zit Simyo?", "acceptedAnswer": {"@type": "Answer", "text": "Simyo zit op het KPN-netwerk. Simyo schrijft op zijn eigen site dat je met Simyo voor bellen en internet het netwerk van KPN gebruikt."}}, {"@type": "Question", "name": "Op welk netwerk zit Youfone?", "acceptedAnswer": {"@type": "Answer", "text": "Youfone zit op het KPN-netwerk. Youfone schrijft op zijn eigen site dat je bij Youfone op het 5G-netwerk van KPN zit."}}, {"@type": "Question", "name": "Op welk netwerk zit Lebara?", "acceptedAnswer": {"@type": "Answer", "text": "Lebara zit op het KPN-netwerk. Lebara schrijft op zijn eigen site dat je op het netwerk van KPN zit."}}, {"@type": "Question", "name": "Op welk netwerk zit Budget Thuis?", "acceptedAnswer": {"@type": "Answer", "text": "Budget Thuis zit op het KPN-netwerk. Budget Thuis schrijft op zijn eigen site dat je op het 5G-netwerk van KPN zit."}}, {"@type": "Question", "name": "Op welk netwerk zit Ben?", "acceptedAnswer": {"@type": "Answer", "text": "Ben zit op het Odido-netwerk. Ben schrijft op zijn eigen site dat je het 5G-netwerk van Odido gebruikt, met een snelheid tot 200 Mbit/s."}}, {"@type": "Question", "name": "Op welk netwerk zit Simpel?", "acceptedAnswer": {"@type": "Answer", "text": "Simpel zit op het Odido-netwerk. Simpel noemt op zijn eigen site het netwerk van Odido."}}, {"@type": "Question", "name": "Op welk netwerk zit hollandsnieuwe?", "acceptedAnswer": {"@type": "Answer", "text": "hollandsnieuwe zit op het Vodafone-netwerk. hollandsnieuwe noemt bij zijn bundels Vodafone 5G, en schrijft onderaan zijn site dat het onderdeel is van Vodafone Libertel B.V."}}, {"@type": "Question", "name": "Op welk netwerk zit 50+ Mobiel?", "acceptedAnswer": {"@type": "Answer", "text": "50+ Mobiel zit op het Vodafone-netwerk. 50+ Mobiel schrijft op zijn eigen site dat het de 5G-masten van Vodafone gebruikt."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Welke mobiele netwerken zijn er in Nederland?", "acceptedAnswer": {"@type": "Answer", "text": "Nederland heeft drie mobiele netwerken: KPN, Odido en Vodafone. Alle andere aanbieders gebruiken een van die drie."}}, {"@type": "Question", "name": "Op welk netwerk zit Simyo?", "acceptedAnswer": {"@type": "Answer", "text": "Simyo zit op het KPN-netwerk. Simyo schrijft op zijn eigen site dat je met Simyo voor bellen en internet het netwerk van KPN gebruikt."}}, {"@type": "Question", "name": "Op welk netwerk zit Youfone?", "acceptedAnswer": {"@type": "Answer", "text": "Youfone zit op het KPN-netwerk. Youfone schrijft op zijn eigen site dat je bij Youfone op het 5G-netwerk van KPN zit."}}, {"@type": "Question", "name": "Op welk netwerk zit Lebara?", "acceptedAnswer": {"@type": "Answer", "text": "Lebara zit op het KPN-netwerk. Lebara schrijft op zijn eigen site dat je op het netwerk van KPN zit."}}, {"@type": "Question", "name": "Op welk netwerk zit Budget Thuis?", "acceptedAnswer": {"@type": "Answer", "text": "Budget Thuis zit op het KPN-netwerk. Budget Thuis schrijft op zijn eigen site dat je op het 5G-netwerk van KPN zit."}}, {"@type": "Question", "name": "Op welk netwerk zit Ben?", "acceptedAnswer": {"@type": "Answer", "text": "Ben zit op het Odido-netwerk. Ben schrijft op zijn eigen site dat je het 5G-netwerk van Odido gebruikt, met een snelheid tot 200 Mbit/s."}}, {"@type": "Question", "name": "Op welk netwerk zit Simpel?", "acceptedAnswer": {"@type": "Answer", "text": "Simpel zit op het Odido-netwerk. Simpel noemt op zijn eigen site het netwerk van Odido."}}, {"@type": "Question", "name": "Op welk netwerk zit hollandsnieuwe?", "acceptedAnswer": {"@type": "Answer", "text": "hollandsnieuwe zit op het Vodafone-netwerk. hollandsnieuwe noemt bij zijn bundels Vodafone 5G, en schrijft onderaan zijn site dat het onderdeel is van Vodafone Libertel B.V."}}, {"@type": "Question", "name": "Op welk netwerk zit 50+ Mobiel?", "acceptedAnswer": {"@type": "Answer", "text": "50+ Mobiel zit op het Vodafone-netwerk. 50+ Mobiel schrijft op zijn eigen site dat het de 5G-masten van Vodafone gebruikt."}}, {"@type": "Question", "name": "Wat is de goedkoopste sim only op het KPN-netwerk?", "acceptedAnswer": {"@type": "Answer", "text": "Van de aanbieders die wij vergelijken, op 15 december 2026, gemiddeld per maand over 2 jaar: rond 10 GB Youfone 10 GB (€ 6,25); 20 tot 30 GB Youfone 20 GB (€ 6,75); 40 GB of meer Youfone 40 GB (€ 7,75); unlimited Budget Thuis Onbeperkt (€ 15,94)."}}, {"@type": "Question", "name": "Wat is de goedkoopste sim only op het Odido-netwerk?", "acceptedAnswer": {"@type": "Answer", "text": "Van de aanbieders die wij vergelijken, op 15 december 2026, gemiddeld per maand over 2 jaar: rond 10 GB Simpel 10 GB (€ 4,25); 20 tot 30 GB Simpel 30 GB (€ 5,50); 40 GB of meer Simpel 40 GB (€ 6,00); unlimited Odido Unlimited Start (€ 25,00)."}}, {"@type": "Question", "name": "Wat is de goedkoopste sim only op het Vodafone-netwerk?", "acceptedAnswer": {"@type": "Answer", "text": "Van de aanbieders die wij vergelijken, op 15 december 2026, gemiddeld per maand over 2 jaar: rond 10 GB 50+ Mobiel 10 GB (€ 5,00); 20 tot 30 GB 50+ Mobiel 25 GB (€ 5,75); 40 GB of meer 50+ Mobiel 40 GB (€ 6,75); unlimited Vodafone Unlimited Start (€ 28,50)."}}]}</script>
 </head>
 <body>
 
@@ -308,9 +362,9 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
   <div class="paginakop"><div>
   <p class="kruimel"><a href="index.html">Home</a> › Netwerken</p>
 
-  <h1>Op welk netwerk zit jouw aanbieder?</h1>
+  <h1>Op welk netwerk zit jouw aanbieder, en wat is per netwerk het goedkoopst?</h1>
 
-  <p class="meta">Nagekeken op 16 en 17 november 2026 op de websites van de aanbieders zelf · 11 aanbieders</p>
+  <p class="meta">Netwerken nagekeken op 16 en 17 november 2026, prijzen op 15 december 2026, op de websites van de aanbieders zelf · 11 aanbieders</p>
   </div></div>
 
   <div class="tablewrap">
@@ -332,7 +386,7 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
     </table>
   </div>
 
-  <p class="intro">Nederland heeft drie mobiele netwerken: KPN, Odido en Vodafone. Alle andere aanbieders gebruiken een van die drie. Hieronder per aanbieder het netwerk, met een link naar de plek op zijn eigen site waar hij dat zegt.</p>
+  <p class="intro">Nederland heeft drie mobiele netwerken: KPN, Odido en Vodafone. Alle andere aanbieders gebruiken een van die drie. Hieronder per netwerk welke aanbieders erop zitten (met een link naar de plek op hun eigen site waar ze dat zeggen) en welke sim only op dat netwerk over 2 jaar het goedkoopst is.</p>
 
   <h2 id="kpn">Het KPN-netwerk: KPN, Simyo, Youfone, Lebara en Budget Thuis</h2>
   <div class="netblok" style="--k:#1E8A3C">
@@ -352,7 +406,58 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
     <p>Budget Thuis zit op het KPN-netwerk. Budget Thuis schrijft op zijn eigen site dat je op het 5G-netwerk van KPN zit.</p>
     <p class="bron">Bron: <a href="https://www.budgetthuis.nl/mobiel/sim-only" rel="nofollow noopener" target="_blank">budgetthuis.nl/mobiel/sim-only</a>, gezien op 17 november 2026 · <a href="budget-thuis-sim-only.html">alle bundels van Budget Thuis →</a></p>
   </div>
-  <p class="uitleg-kort">Bereik op jouw adres: <a href="https://www.kpn.com/netwerk/dekkingskaart" rel="nofollow noopener" target="_blank">dekkingskaart van KPN</a> · <a href="sim-only-kpn-netwerk.html">goedkoopste sim only op het KPN-netwerk →</a></p>
+  <p class="uitleg-kort">Bereik op jouw adres: <a href="https://www.kpn.com/netwerk/dekkingskaart" rel="nofollow noopener" target="_blank">dekkingskaart van KPN</a></p>
+  <h3>Goedkoopste sim only op het KPN-netwerk</h3>
+  <p>Per hoeveelheid data (rond 10 GB,20 tot 30 GB, 40 GB of meer, unlimited) de goedkoopste over 2 jaar op het KPN-netwerk, van de 11 aanbieders die wij vergelijken. Nagekeken op 15 december 2026, inclusief de actie.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Aanbieder</th><th>Bundel</th><th>Bellen</th><th>Nu per maand</th><th>Daarna</th><th>In 2 jaar</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="prov"><a class="aanb" href="youfone-sim-only.html">Youfone</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 10 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">10 GB</text></svg></td>
+            <td>10 GB<img class="logo" src="img/logo/youfone.png" alt="Youfone" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 3,50<span class="netwerk">€ 3,50 de eerste 12 maanden</span></td>
+            <td class="num">€ 9,00</td>
+            <td class="num"><strong>€ 150</strong><span class="netwerk">gem. € 6,25 p/m</span></td>
+            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=op-welk-netwerk-zit&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="youfone-sim-only.html">Youfone</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 20 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">20 GB</text></svg></td>
+            <td>20 GB<img class="logo" src="img/logo/youfone.png" alt="Youfone" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 3,50<span class="netwerk">€ 3,50 de eerste 12 maanden</span></td>
+            <td class="num">€ 10,00</td>
+            <td class="num"><strong>€ 162</strong><span class="netwerk">gem. € 6,75 p/m</span></td>
+            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=op-welk-netwerk-zit&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="youfone-sim-only.html">Youfone</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 40 GB, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">40 GB</text></svg></td>
+            <td>40 GB<img class="logo" src="img/logo/youfone.png" alt="Youfone" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 3,50<span class="netwerk">€ 3,50 de eerste 12 maanden</span></td>
+            <td class="num">€ 12,00</td>
+            <td class="num"><strong>€ 186</strong><span class="netwerk">gem. € 7,75 p/m</span></td>
+            <td><a class="go" href="https://lt45.net/c/?si=1174&amp;li=73446&amp;wi=447744&amp;ws=op-welk-netwerk-zit&amp;dl=sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Youfone">Bekijk bij Youfone →</a><span class="naar">naar youfone.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="budget-thuis-sim-only.html">Budget Thuis</a><span class="netwerk">KPN-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, KPN-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#1E8A3C" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#1E8A3C">Onbeperkt</text></svg></td>
+            <td>Onbeperkt<span class="netwerk">tot 25 Mbit/s</span></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 0,50<span class="netwerk">€ 0,50 de eerste 5 maanden</span></td>
+            <td class="num">€ 20,00</td>
+            <td class="num"><strong>€ 382</strong><span class="netwerk">gem. € 15,94 p/m</span></td>
+            <td><a class="go" href="https://www.budgetthuis.nl/mobiel/sim-only" rel="nofollow noopener" target="_blank" data-aff="Budget Thuis">Bekijk bij Budget Thuis →</a><span class="naar">naar budgetthuis.nl</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  <div class="uitgelicht">
+    <h3>Zelfde netwerk, ander prijskaartje</h3>
+    <p>Rond 10 GB: je betaalt bij Youfone (10 GB) gemiddeld € 6,25 per maand over 2 jaar. Bij KPN zelf (10 GB) is dat € 19,50. Dat scheelt € 13,25 per maand, € 318,00 over 2 jaar, op hetzelfde netwerk. Let op, belminuten: bij KPN onbeperkt of 150 min.</p>
+    <p>Extra's of korting die je alleen krijgt als je ook internet thuis neemt, tellen we niet mee.</p>
+  </div>
+
 
   <h2 id="odido">Het Odido-netwerk: Odido, Ben en Simpel</h2>
   <div class="netblok" style="--k:#6A3FD0">
@@ -366,7 +471,58 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
     <p>Simpel zit op het Odido-netwerk. Simpel noemt op zijn eigen site het netwerk van Odido.</p>
     <p class="bron">Bron: <a href="https://www.simpel.nl/sim-only" rel="nofollow noopener" target="_blank">simpel.nl/sim-only</a>, gezien op 16 november 2026 · <a href="simpel-sim-only.html">alle bundels van Simpel →</a></p>
   </div>
-  <p class="uitleg-kort">Bereik op jouw adres: <a href="https://www.odido.nl/netwerk/dekking" rel="nofollow noopener" target="_blank">dekkingskaart van Odido</a> · <a href="sim-only-odido-netwerk.html">goedkoopste sim only op het Odido-netwerk →</a></p>
+  <p class="uitleg-kort">Bereik op jouw adres: <a href="https://www.odido.nl/netwerk/dekking" rel="nofollow noopener" target="_blank">dekkingskaart van Odido</a></p>
+  <h3>Goedkoopste sim only op het Odido-netwerk</h3>
+  <p>Per hoeveelheid data (rond 10 GB,20 tot 30 GB, 40 GB of meer, unlimited) de goedkoopste over 2 jaar op het Odido-netwerk, van de 11 aanbieders die wij vergelijken. Nagekeken op 15 december 2026, inclusief de actie.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Aanbieder</th><th>Bundel</th><th>Bellen</th><th>Nu per maand</th><th>Daarna</th><th>In 2 jaar</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="prov"><a class="aanb" href="simpel-sim-only.html">Simpel</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 10 GB, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">10 GB</text></svg></td>
+            <td>10 GB<span class="netwerk">tot 150 Mbit/s</span><img class="logo" src="img/logo/simpel.png" alt="Simpel" height="24" loading="lazy"></td>
+            <td>250 min</td>
+            <td class="num">€ 1,00<span class="netwerk">€ 1,00 de eerste 12 maanden</span></td>
+            <td class="num">€ 7,50</td>
+            <td class="num"><strong>€ 102</strong><span class="netwerk">gem. € 4,25 p/m</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=op-welk-netwerk-zit&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="simpel-sim-only.html">Simpel</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 30 GB, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">30 GB</text></svg></td>
+            <td>30 GB<span class="netwerk">tot 150 Mbit/s</span><img class="logo" src="img/logo/simpel.png" alt="Simpel" height="24" loading="lazy"></td>
+            <td>250 min</td>
+            <td class="num">€ 1,00<span class="netwerk">€ 1,00 de eerste 12 maanden</span></td>
+            <td class="num">€ 10,00</td>
+            <td class="num"><strong>€ 132</strong><span class="netwerk">gem. € 5,50 p/m</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=op-welk-netwerk-zit&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="simpel-sim-only.html">Simpel</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 40 GB, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">40 GB</text></svg></td>
+            <td>40 GB<span class="netwerk">tot 150 Mbit/s</span><img class="logo" src="img/logo/simpel.png" alt="Simpel" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 1,00<span class="netwerk">€ 1,00 de eerste 12 maanden</span></td>
+            <td class="num">€ 11,00</td>
+            <td class="num"><strong>€ 144</strong><span class="netwerk">gem. € 6,00 p/m</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=op-welk-netwerk-zit&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a><span class="naar">naar simpel.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="odido-sim-only.html">Odido</a><span class="netwerk">Odido-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#6A3FD0">Onbeperkt</text></svg></td>
+            <td>Unlimited Start<span class="netwerk">tot 20 Mbit/s</span><img class="logo" src="img/logo/odido.png" alt="Odido" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 25,00</td>
+            <td class="num">€ 25,00</td>
+            <td class="num"><strong>€ 600</strong><span class="netwerk">gem. € 25,00 p/m</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=8389&amp;awinaffid=3154728&amp;clickref=op-welk-netwerk-zit&amp;ued=https%3A%2F%2Fwww.odido.nl%2Fmobiel-abonnement%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Odido">Bekijk bij Odido →</a><span class="naar">naar odido.nl</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  <div class="uitgelicht">
+    <h3>Zelfde netwerk, ander prijskaartje</h3>
+    <p>Rond 10 GB: je betaalt bij Simpel (10 GB) gemiddeld € 4,25 per maand over 2 jaar. Bij Odido zelf (10 GB) is dat € 17,50. Dat scheelt € 13,25 per maand, € 318,00 over 2 jaar, op hetzelfde netwerk. Let op, belminuten: bij Simpel 250 min.</p>
+    <p>Extra's of korting die je alleen krijgt als je ook internet thuis neemt, tellen we niet mee.</p>
+  </div>
+
 
   <h2 id="vodafone">Het Vodafone-netwerk: Vodafone, hollandsnieuwe en 50+ Mobiel</h2>
   <div class="netblok" style="--k:#D21F2B">
@@ -380,15 +536,66 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
     <p>50+ Mobiel zit op het Vodafone-netwerk. 50+ Mobiel schrijft op zijn eigen site dat het de 5G-masten van Vodafone gebruikt.</p>
     <p class="bron">Bron: <a href="https://bestellen.50plusmobiel.nl/sim-only" rel="nofollow noopener" target="_blank">bestellen.50plusmobiel.nl/sim-only</a>, gezien op 16 november 2026 · <a href="50plus-mobiel-sim-only.html">alle bundels van 50+ Mobiel →</a></p>
   </div>
-  <p class="uitleg-kort">Bereik op jouw adres: <a href="https://www.vodafone.nl/support/internet-en-dekking/dekkingskaart.shtml" rel="nofollow noopener" target="_blank">dekkingskaart van Vodafone</a> · <a href="sim-only-vodafone-netwerk.html">goedkoopste sim only op het Vodafone-netwerk →</a></p>
+  <p class="uitleg-kort">Bereik op jouw adres: <a href="https://www.vodafone.nl/support/internet-en-dekking/dekkingskaart.shtml" rel="nofollow noopener" target="_blank">dekkingskaart van Vodafone</a></p>
+  <h3>Goedkoopste sim only op het Vodafone-netwerk</h3>
+  <p>Per hoeveelheid data (rond 10 GB,20 tot 30 GB, 40 GB of meer, unlimited) de goedkoopste over 2 jaar op het Vodafone-netwerk, van de 11 aanbieders die wij vergelijken. Nagekeken op 15 december 2026, inclusief de actie.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Aanbieder</th><th>Bundel</th><th>Bellen</th><th>Nu per maand</th><th>Daarna</th><th>In 2 jaar</th><th></th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="prov"><a class="aanb" href="50plus-mobiel-sim-only.html">50+ Mobiel</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 10 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">10 GB</text></svg></td>
+            <td>10 GB<span class="netwerk">tot 350 Mbit/s</span><img class="logo" src="img/logo/50plus.png" alt="50+ Mobiel" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 2,50<span class="netwerk">€ 2,50 de eerste 12 maanden</span></td>
+            <td class="num">€ 7,50</td>
+            <td class="num"><strong>€ 120</strong><span class="netwerk">gem. € 5,00 p/m</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=op-welk-netwerk-zit&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="50plus-mobiel-sim-only.html">50+ Mobiel</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 25 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">25 GB</text></svg></td>
+            <td>25 GB<span class="netwerk">tot 350 Mbit/s</span><img class="logo" src="img/logo/50plus.png" alt="50+ Mobiel" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 2,50<span class="netwerk">€ 2,50 de eerste 12 maanden</span></td>
+            <td class="num">€ 9,00</td>
+            <td class="num"><strong>€ 138</strong><span class="netwerk">gem. € 5,75 p/m</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=op-welk-netwerk-zit&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="50plus-mobiel-sim-only.html">50+ Mobiel</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: 40 GB, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="66" style="font-family:'Bricolage Grotesque',sans-serif;font-size:36px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">40 GB</text></svg></td>
+            <td>40 GB (nu 55 GB)<span class="netwerk">tot 350 Mbit/s</span><img class="logo" src="img/logo/50plus.png" alt="50+ Mobiel" height="24" loading="lazy"></td>
+            <td>onbeperkt</td>
+            <td class="num">€ 2,50<span class="netwerk">€ 2,50 de eerste 12 maanden</span></td>
+            <td class="num">€ 11,00</td>
+            <td class="num"><strong>€ 162</strong><span class="netwerk">gem. € 6,75 p/m</span></td>
+            <td><a class="go" href="https://www.awin1.com/cread.php?awinmid=25232&amp;awinaffid=3154728&amp;clickref=op-welk-netwerk-zit&amp;ued=https%3A%2F%2Fbestellen.50plusmobiel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="50+ Mobiel">Bekijk bij 50+ Mobiel →</a><span class="naar">naar 50plusmobiel.nl</span></td>
+          </tr>
+          <tr>
+            <td class="prov"><a class="aanb" href="vodafone-sim-only.html">Vodafone</a><span class="netwerk">Vodafone-netwerk</span><svg class="sim mini" viewBox="0 0 170 108" height="46" role="img" aria-label="Getekende simkaart: Onbeperkt, Vodafone-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#D21F2B" stroke-width="5"/><rect x="16" y="38" width="36" height="30" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 53h36M28 38v30M40 38v30" stroke="#B8933A" stroke-width="1.2"/><text x="60" y="62" style="font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:700;letter-spacing:-.02em" fill="#D21F2B">Onbeperkt</text></svg></td>
+            <td>Unlimited Start</td>
+            <td>150 min</td>
+            <td class="num">€ 28,50</td>
+            <td class="num">€ 28,50</td>
+            <td class="num"><strong>€ 684</strong><span class="netwerk">gem. € 28,50 p/m</span></td>
+            <td><a class="go" href="https://www.vodafone.nl/abonnement/mobiel/sim-only" rel="nofollow noopener" target="_blank" data-aff="Vodafone">Bekijk bij Vodafone →</a><span class="naar">naar vodafone.nl</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  <div class="uitgelicht">
+    <h3>Zelfde netwerk, ander prijskaartje</h3>
+    <p>Rond 10 GB: je betaalt bij 50+ Mobiel (10 GB) gemiddeld € 5,00 per maand over 2 jaar. Bij Vodafone zelf (15 GB) is dat € 20,00. Dat scheelt € 15,00 per maand, € 360,00 over 2 jaar, op hetzelfde netwerk. Let op, belminuten: bij Vodafone 150 min.</p>
+    <p>Extra's of korting die je alleen krijgt als je ook internet thuis neemt, tellen we niet mee.</p>
+  </div>
+
 
   <div class="uitgelicht">
     <h3>Zelfde netwerk, zelfde masten, ander prijskaartje</h3>
-    <p>Een goedkoper merk op hetzelfde netwerk gebruikt dezelfde masten als het bekende merk. Wat wel kan verschillen: de maximale snelheid, of 5G erbij zit, en natuurlijk de prijs. Per netwerk zetten we de goedkoopste over 2 jaar op een rij:</p>
+    <p>Een goedkoper merk op hetzelfde netwerk gebruikt dezelfde masten als het bekende merk. Wat wel kan verschillen: de maximale snelheid, of 5G erbij zit, en natuurlijk de prijs. Hierboven staat per netwerk de goedkoopste over 2 jaar; spring direct naar:</p>
   <div class="netlinks">
-    <a href="sim-only-kpn-netwerk.html" style="--k:#1E8A3C">Goedkoopste op het KPN-netwerk →</a>
-    <a href="sim-only-odido-netwerk.html" style="--k:#6A3FD0">Goedkoopste op het Odido-netwerk →</a>
-    <a href="sim-only-vodafone-netwerk.html" style="--k:#D21F2B">Goedkoopste op het Vodafone-netwerk →</a>
+    <a href="op-welk-netwerk-zit.html#kpn" style="--k:#1E8A3C">Goedkoopste op het KPN-netwerk →</a>
+    <a href="op-welk-netwerk-zit.html#odido" style="--k:#6A3FD0">Goedkoopste op het Odido-netwerk →</a>
+    <a href="op-welk-netwerk-zit.html#vodafone" style="--k:#D21F2B">Goedkoopste op het Vodafone-netwerk →</a>
   </div>
   </div>
 
