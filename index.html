@@ -243,6 +243,7 @@ section .t-datum{color:var(--ink-soft)}
 .vb-rij.uit strong{font-size:24px;color:#FFD166}
 .vb-noot{font-size:13px;color:#9DB0BC;margin-top:4px}
 @media (max-width:820px){.hero-top{grid-template-columns:1fr;gap:26px}}
+/* menu-veeg */@media (max-width:640px){.nav{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:28px}.nav::-webkit-scrollbar{display:none}}
 /* AUTO:STIJL (gemaakt door _bouw/maak.py; vriendelijke stijl 17-11-2026) */
 :root{--paper:#FBF8F3;--ink:#1D2A35;--ink-soft:#5B6874;--signal:#0F8A6C;--signal-tint:#E2F3EC;--line:#ECE6DC;--zon:#FFD66B;--mono:"IBM Plex Sans","Segoe UI",system-ui,sans-serif}
 body{background:var(--paper)}
@@ -370,6 +371,8 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
       <a href="index.html#kies/p/sim">Sim only</a>
       <a href="index.html#kies/p/tel">Telefoons</a>
       <a href="index.html#kies/p/thuis">Internet thuis</a>
+      <a href="smartwatches.html">Smartwatches</a>
+      <a href="telefoonabonnement-kind.html">Kinderen</a>
       <a href="verschillen-sim-only.html">Uitleg en tips</a>
     </nav>
   </div>
@@ -840,6 +843,29 @@ var bel='ja',alles=false,bewogen=false,nuWaarde='',LAATST=null,buiten=false,stil
 // Telefoon + sim only (mystery shopper 4-12: "de telefoon die ik koos staat niet meer in de uitkomst"): de gekozen telefoon
 // blijft staan zolang de pagina open is (geen cookies).
 var TELKEUS=null,LAATSTTEL=null;
+// Proef 16-12-2026 (Ruud): na "Voor mezelf of mijn gezin" eerst "nieuw of verlengen", dan "met of zonder toestel", in plaats van
+// 7 knoppen op één scherm. Ze komen uit op dezelfde keuze als vroeger, zodat de link (#kies/p/sim/...), het menu en oude links
+// blijven werken. Alleen zolang de pagina open is, geen cookies.
+var SUB=[];
+var SUBL={nieuw:'Nieuw of overstappen',verleng:'Verlengen',zonder:'Zonder toestel',los:'Toestel los',abo:'Toestel + abonnement'};
+function subVraag(){
+  var verl=SUB[0]==='verleng';
+  if(SUB.length===0)return{id:'regel',kop:'Wat wil je regelen?',sub:'Kies er één. Je kunt altijd een stap terug.',lijst:[
+    {w:'nieuw',t:'Nieuw abonnement of overstappen',s:'Ook als je nu nog nergens zit. Overstappen kan met je eigen nummer',ico:I.sim},
+    {w:'verleng',t:'Abonnement verlengen',s:'Bij je huidige aanbieder: wat het daar kost, en wat overstappen zou schelen',ico:I.verleng}]};
+  return{id:'toestel',kop:'Met of zonder toestel?',sub:'',lijst:[
+    {w:'zonder',t:'Zonder toestel',s:'Sim only: je houdt je eigen telefoon',ico:I.sim},
+    {w:'los',t:'Met toestel, los gekocht',s:'Prijs per winkel. Daarna zoek je er een sim only bij',ico:I.tel},
+    {w:'abo',t:'Met toestel, samen met het abonnement',s:verl?'Verlengen met een nieuwe telefoon: zo werkt het per aanbieder':'Toestel en abonnement samen: wat betaal je in 2 jaar',ico:I.tel}]};
+}
+// Waar de korte vragen op uitkomen: een keuze uit de oude lijst, een pagina, of null (dan komt er nog een vraag).
+function subEinde(){
+  var r=SUB[0],t=SUB[1];
+  if(t==='zonder')return{w:r==='verleng'?'verleng':'sim'};
+  if(t==='los')return{w:'tel'};
+  if(t==='abo')return{href:r==='verleng'?'nummerbehoud-en-verlengen.html#toestel':'telefoon-met-abonnement.html'};
+  return null;
+}
 var PK={i:'Alleen internet',it:'Internet en tv',itb:'Internet, tv en vast bellen'};
 // Telefoons: filteren op merk en opslag (eigenaar 4-12: "ook bij toestellen moeten mensen kunnen filteren op merk en GB").
 // Alleen zolang de pagina open is, geen cookies.
@@ -883,7 +909,7 @@ function label(st,v){
 
 // De vraag bij een stap: kop, uitleg en groepen knoppen.
 function vraag(st,S){
-  if(st==='voor')return{kop:'Voor wie is het?',sub:'Sim only, verlengen, een telefoon, internet thuis of mobiel en internet samen: kies hieronder en je bent in een paar stappen klaar.',groepen:[{soort:'twee',lijst:[
+  if(st==='voor')return{kop:'Voor wie is het?',sub:'Sim only, verlengen of een telefoon: kies hieronder en je bent in een paar stappen klaar. Internet thuis, smartwatches en meer staan bovenaan in het menu.',groepen:[{soort:'twee',lijst:[
     {w:'p',t:'Voor mezelf of mijn gezin',s:'Particulier, prijzen met btw',ico:I.huis},
     {w:'z',t:'Voor mijn bedrijf',s:'Zakelijk, ook als zzp’er',ico:I.werk},
     // Ruud 14-12: "kind pagina en smart watch pagina zie ik ook niet?"
@@ -1036,6 +1062,8 @@ function simUit(S){
   }
   if(lt!==24){var niet=NAMEN.filter(function(x){return AANB[x]['lt'+lt]==null});if(niet.length)h+='<p class="kh-noot">Niet in deze lijst: '+esc(niet.join(', '))+'. Bij hen zagen we '+(lt===12?'geen abonnement van 1 jaar':'geen maandelijks opzegbaar abonnement, of niet de prijs ervan')+'.</p>'}
   if(!verl)h+=NUMMER;
+  // Proef: internet thuis zit niet meer in de vragen; wie het er ook bij wil, vindt het hier (en bovenaan in het menu).
+  if(!verl)h+='<p class="sh-bel"><button type="button" data-naar="p/samen">Ook internet thuis? Bekijk mobiel en internet thuis samen, met korting →</button></p>';
   if(h.indexOf('class="aff"')>=0)h+=AFF;
   return h+'<p class="kh-noot">Volgorde op wat je betaalt, nooit op vergoeding. <a href="sim-only.html">Alle bundels op een rij →</a></p>';
 }
@@ -1180,15 +1208,22 @@ function teken(){
     var stj=stappen(S.slice(0,j))[j],vj=stj?vraag(stj,S.slice(0,j)):null;
     if(!vj||!opties(vj).some(function(o){return o.w===S[j]&&!o.uit})){S=S.slice(0,j);break}
   }
+  // Proef: de korte vragen na "Voor mezelf of mijn gezin". Past de onthouden route niet bij de link (bijv. via het menu), dan vergeten.
+  if(!S.length)SUB=[];
+  var inSub=S.length===1&&S[0]==='p';
+  if(inSub&&subEinde())SUB.pop();
+  if(S.length>=2){var se=subEinde();if(S[0]!=='p'||!se||se.w!==S[1])SUB=[]}
+  var EXTRA=(S.length>=2&&SUB.length)?SUB.length-1:0;
   var st=stappen(S),klaar=S.length>0&&S.length>=st.length,i=Math.min(S.length,st.length);
   var tel=S[1]==='tel',N=S[0]==='z'?1:tel?3:(S.length>=2?st.length:0);if(tel&&!klaar)i=Math.min(i,2);
   // Zolang de route niet bekend is, geen totaal (bij sim zijn het er 5, bij een telefoon 3).
-  $('sh-stap').textContent=klaar?(S[1]==='thuis'?'Internet thuis':'Jouw uitkomst'):tel?'Kies je telefoon':'Vraag '+(i+1)+(N?' van '+N:'');
-  var b='';for(var k=0;k<N;k++)b+='<li class="'+(k<i||klaar?'af':(k===i?'nu':''))+'"></li>';
+  $('sh-stap').textContent=klaar?(S[1]==='thuis'?'Internet thuis':'Jouw uitkomst'):tel?'Kies je telefoon':inSub?'Vraag '+(2+SUB.length):'Vraag '+(i+1+EXTRA)+(N?' van '+(N+EXTRA):'');
+  var NB=N?N+EXTRA:0,IB=i+EXTRA;var b='';for(var k=0;k<NB;k++)b+='<li class="'+(k<IB||klaar?'af':(k===IB?'nu':''))+'"></li>';
   $('sh-bol').innerHTML=b;
   var chips=S.map(function(v,j){return '<button type="button" data-terug="'+j+'">'+esc(label(stappen(S.slice(0,j))[j],v))+'</button>'});
   // Telefoon: merk, toestel en opslag samen in één keuze; klikken brengt je terug naar het filterscherm.
   if(tel&&S.length>2){var tt=telVan(S[3]);chips=chips.slice(0,2).concat(['<button type="button" data-terug="2">'+esc(klaar&&tt?tt.naam+', '+S[4]:S[2])+'</button>'])}
+  if(SUB.length&&(inSub||S.length>=2)){var sc=SUB.map(function(v,k){return '<button type="button" data-subterug="'+k+'">'+esc(SUBL[v]||v)+'</button>'});chips=chips.slice(0,1).concat(sc,chips.slice(2))}
   // Opnieuw beginnen (eigenaar 6-12-2026: "een reset knopje ... ipv stap voor stap terug"): boven bij de keuzes en onderaan.
   if(S.length>=2)chips.push('<button type="button" class="sh-reset" data-opnieuw="1">↺ Opnieuw beginnen</button>');
   $('sh-chips').innerHTML=chips.join('');
@@ -1199,6 +1234,9 @@ function teken(){
   if(tel&&!klaar&&S.length>=2){
     if(S.length>2)fMerk=S[2];
     h=telLijst();
+  }else if(inSub){
+    var sv=subVraag();
+    h='<h2 tabindex="-1">'+esc(sv.kop)+'</h2>'+(sv.sub?'<p class="kh-sub">'+esc(sv.sub)+'</p>':'')+'<div class="sh-knoppen twee" role="group">'+sv.lijst.map(function(o){return knop(o).replace('data-w=','data-sub=')}).join('')+'</div>';
   }else if(!klaar){
     var v=vraag(st[i],S);
     h='<h2 tabindex="-1">'+esc(v.kop)+'</h2>'+(v.sub?'<p class="kh-sub">'+esc(v.sub)+'</p>':'')
@@ -1210,6 +1248,7 @@ function teken(){
   // eigen keuze en één keer per bezoek aan de pagina. GoatCounter: geen cookies, geen persoonsgegevens; telt alleen op de echte site.
   if(bewogen){
     var pad='stap/'+(S[0]==='z'?'zakelijk':(S[1]||'start'))+'/'+(klaar?'uitkomst':(i+1)+'-'+(tel&&S.length>=2?'telefoons':st[i]));
+    if(inSub)pad='stap/start/'+(2+SUB.length)+'-'+subVraag().id;
     if(!GETELD[pad]&&window.goatcounter&&window.goatcounter.count){GETELD[pad]=1;window.goatcounter.count({path:pad,title:'Stappenhulp '+pad.slice(5),event:true})}
   }
   if((bewogen||spring)&&!stil){
@@ -1224,6 +1263,8 @@ $('kiezen').addEventListener('click',function(e){
   if(!b||b.closest('#sh-thuis'))return;
   var S=lees();
   if(b.hasAttribute('data-href')){location.href=b.getAttribute('data-href');return}
+  if(b.hasAttribute('data-sub')){SUB.push(b.getAttribute('data-sub'));bewogen=true;var e2=subEinde();if(!e2){teken();return}if(e2.href){location.href=e2.href;return}zet([S[0],e2.w]);return}
+  if(b.hasAttribute('data-subterug')){SUB=SUB.slice(0,+b.getAttribute('data-subterug'));bewogen=true;if(S.length===1)teken();else zet([S[0]]);return}
   if(b.hasAttribute('data-w')){var st=stappen(S);zet(S.slice(0,Math.min(S.length,st.length)).concat([b.getAttribute('data-w')]))}
   else if(b.hasAttribute('data-terug')){var n=+b.getAttribute('data-terug');if(S[1]==='tel'&&n===2&&S.length>2)fMerk=S[2];zet(S.slice(0,n))}
   else if(b.hasAttribute('data-naar')){if(b.hasAttribute('data-telkeus'))TELKEUS=LAATSTTEL;zet(b.getAttribute('data-naar').split('/'))}
@@ -1234,7 +1275,8 @@ $('kiezen').addEventListener('click',function(e){
     if(S.length>2)history.replaceState(null,'','#kies/'+S.slice(0,2).map(encodeURIComponent).join('/'));
     teken();
   }
-  else if(b.id==='sh-opnieuw'||b.hasAttribute('data-opnieuw')){fMerk='';fGb='';fKl='';TELKEUS=null;alles=false;buiten=false;zet([])}
+  else if(b.id==='sh-opnieuw'||b.hasAttribute('data-opnieuw')){SUB=[];fMerk='';fGb='';fKl='';TELKEUS=null;alles=false;buiten=false;zet([])}
+  else if(b.id==='sh-terug'&&S.length===1&&S[0]==='p'&&SUB.length){SUB.pop();bewogen=true;teken()}
   else if(b.id==='sh-terug')zet(S[1]==='tel'&&S.length>2?S.slice(0,2):S.slice(0,Math.max(0,S.length-1)));
   else if(b.hasAttribute('data-bel')){bel=b.getAttribute('data-bel');stil=true;teken()}
   else if(b.id==='sh-alles'){alles=!alles;stil=true;teken()}
