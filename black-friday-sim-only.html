@@ -248,6 +248,19 @@ a.simlink{display:block;margin-top:12px;font-weight:600;font-size:14.5px;color:v
 .vb-los .stip{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:8px}
 .vb-los .stip.a{background:#7FD8B6}.vb-los .stip.n{background:#4A5B67}
 .vb-los .vb-noot{font-size:13px;color:#C9D4DB;margin:10px 0 0}
+
+ul.ek-lijst{list-style:none!important;margin:18px 0 0!important;padding:0!important;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.ek-lijst li.ek{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:0;display:flex;flex-direction:column}
+.ek-kop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ek h3{margin:0;font-size:18px;line-height:1.25}.ek h3 span{display:block;font-family:var(--body);font-weight:400;font-size:15px;color:var(--ink-soft)}
+.ek p.ek-tot{margin:0;text-align:right;font-size:13.5px;line-height:1.2;color:var(--ink-soft);white-space:nowrap}.ek p.ek-tot strong{display:block;font-family:var(--display);font-size:27px;color:var(--ink);line-height:1.1}
+.ek-actie{margin:10px 0 12px;font-size:15.5px;line-height:1.45}
+.ek a.go{display:block;padding:13px 16px;font-size:16px;margin-top:auto}
+.ek details{margin-top:10px;font-size:14px;color:var(--ink-soft)}.ek summary{cursor:pointer;padding:4px 0}.ek details p{margin:6px 0 0;font-size:14px;line-height:1.5}
+.ek-anders{background:var(--signal-tint);border-radius:18px;padding:18px;margin:16px 0 10px}.ek-anders h3{margin:0 0 4px;font-size:19px}.ek-anders p{margin:0 0 12px;font-size:15.5px}
+.ek-keus{display:flex;flex-wrap:wrap;gap:8px}.ek-keus a{background:#fff;border:1.5px solid var(--signal);color:var(--signal);border-radius:999px;padding:11px 16px;font-weight:600;font-size:15px;line-height:1.2;text-decoration:none}
+.ek-noot{font-size:14px;color:var(--ink-soft)}
+
 /* AUTO:STIJL (gemaakt door _bouw/maak.py; vriendelijke stijl 17-11-2026) */
 :root{--paper:#FBF8F3;--ink:#1D2A35;--ink-soft:#5B6874;--signal:#0F8A6C;--signal-tint:#E2F3EC;--line:#ECE6DC;--zon:#FFD66B;--mono:"IBM Plex Sans","Segoe UI",system-ui,sans-serif}
 body{background:var(--paper)}
@@ -417,15 +430,28 @@ img.logo{display:block;width:auto;max-width:120px;object-fit:contain;margin:8px 
 
   <p class="intro">Black Friday 2026 is voorbij, maar op 15 december 2026 gaven veel aanbieders nog korting. Een lage prijs in de eerste maanden zegt weinig. Wij laten zien wat je in 2 jaar betaalt, zodat je ziet welke actie echt goedkoop is.</p>
 
-  <h2 id="een-euro">Sim only voor € 1 per maand: wat betaal je echt in 2 jaar?</h2>
-  <p>€ 1 is een actieprijs. Na 5, 6 of 12 maanden betaal je de normale prijs, en die telt het zwaarst.</p>
-  <ul class="een-euro">
-    <li><strong>Simpel 18 GB: € 120 in 2 jaar.</strong> De eerste 12 maanden € 1,00, daarna € 9,00 per maand (12 × € 1,00 + 12 × € 9,00 = € 120,00), gemiddeld € 5,00 per maand. 250 minuten bellen.<p class="een-knop"><a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=black-friday-sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a></p></li>
-    <li><strong>hollandsnieuwe 20 GB: € 168 in 2 jaar.</strong> De eerste 6 maanden € 1,00, daarna € 9,00 per maand (6 × € 1,00 + 18 × € 9,00 = € 168,00), gemiddeld € 7,00 per maand. Bellen gaat van je bundel af; onbeperkt bellen kost € 2,00 per maand extra.<p class="een-knop"><a class="go" href="https://www.hollandsnieuwe.nl/sim-only" rel="nofollow noopener" target="_blank" data-aff="hollandsnieuwe">Bekijk bij hollandsnieuwe →</a></p></li>
-    <li><strong>Budget Thuis 30 GB: € 192,50 in 2 jaar.</strong> De eerste 5 maanden € 0,50, daarna € 10,00 per maand (5 × € 0,50 + 19 × € 10,00 = € 192,50), gemiddeld € 8,02 per maand. 200 minuten bellen; onbeperkt bellen kost de eerste 5 maanden niets extra, daarna € 1,50 per maand.<p class="een-knop"><a class="go" href="https://dc.budgetthuis.nl/c/?si=14759&amp;li=1636713&amp;wi=447744&amp;ws=black-friday-sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Budget Thuis">Bekijk bij Budget Thuis →</a></p></li>
+  <h2 id="een-euro">€ 1 per maand: wat betaal je echt in 2 jaar?</h2>
+  <p>Na de actie gaat de prijs omhoog. Daarom tellen wij alle 24 maanden op.</p>
+  <ul class="ek-lijst">
+    <li class="ek"><div class="ek-kop"><h3>Simpel <span>18 GB</span></h3><p class="ek-tot"><strong>€&nbsp;120</strong> in 2&nbsp;jaar</p></div>
+      <p class="ek-actie">12 maanden €&nbsp;1, daarna €&nbsp;9 per maand. 250 minuten bellen.</p>
+      <a class="go" href="https://www.awin1.com/cread.php?awinmid=8424&amp;awinaffid=3154728&amp;clickref=black-friday-sim-only&amp;ued=https%3A%2F%2Fwww.simpel.nl%2Fsim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Simpel">Bekijk bij Simpel →</a>
+      <details><summary>Zo komen we aan €&nbsp;120</summary><p>12 × € 1,00 + 12 × € 9,00 = € 120,00. Dat is gemiddeld € 5,00 per maand. 250 minuten bellen.</p></details></li>
+    <li class="ek"><div class="ek-kop"><h3>hollandsnieuwe <span>20 GB</span></h3><p class="ek-tot"><strong>€&nbsp;168</strong> in 2&nbsp;jaar</p></div>
+      <p class="ek-actie">6 maanden €&nbsp;1, daarna €&nbsp;9 per maand. Bellen gaat van je bundel af.</p>
+      <a class="go" href="https://www.hollandsnieuwe.nl/sim-only" rel="nofollow noopener" target="_blank" data-aff="hollandsnieuwe">Bekijk bij hollandsnieuwe →</a>
+      <details><summary>Zo komen we aan €&nbsp;168</summary><p>6 × € 1,00 + 18 × € 9,00 = € 168,00. Dat is gemiddeld € 7,00 per maand. Bellen gaat van je bundel af; onbeperkt bellen kost € 2,00 per maand extra.</p></details></li>
+    <li class="ek"><div class="ek-kop"><h3>Budget Thuis <span>30 GB</span></h3><p class="ek-tot"><strong>€&nbsp;192,50</strong> in 2&nbsp;jaar</p></div>
+      <p class="ek-actie">5 maanden €&nbsp;0,50, daarna €&nbsp;10 per maand. 200 minuten bellen.</p>
+      <a class="go" href="https://dc.budgetthuis.nl/c/?si=14759&amp;li=1636713&amp;wi=447744&amp;ws=black-friday-sim-only" rel="sponsored nofollow noopener" target="_blank" data-aff="Budget Thuis">Bekijk bij Budget Thuis →</a>
+      <details><summary>Zo komen we aan €&nbsp;192,50</summary><p>5 × € 0,50 + 19 × € 10,00 = € 192,50. Dat is gemiddeld € 8,02 per maand. 200 minuten bellen; onbeperkt bellen kost de eerste 5 maanden niets extra, daarna € 1,50 per maand.</p></details></li>
   </ul>
-  <p>Prijzen nagekeken op 15 december 2026 op de sites van de aanbieders, bij een abonnement van 2 jaar. Per aanbieder één bundel rond 20 GB, op volgorde van wat je in 2 jaar betaalt. <a href="index.html#werkwijze">Zo werken wij</a>.</p>
-  <p>Het verschil zit in twee dingen: hoe lang de actie duurt (5, 6 of 12 maanden) en wat je daarna per maand betaalt. Reken daarom altijd verder dan de actie. De aansluitkosten waren op 15 december 2026 bij alle drie € 0. Alle acties, ook die boven € 1, staan <a href="#acties">hieronder</a> op volgorde van wat je in 2 jaar betaalt.</p>
+  <p class="ek-noot">Op volgorde van prijs. <a href="index.html#werkwijze">Zo werken wij</a>. Nagekeken op 15 december 2026 bij de aanbieders zelf, abonnement van 2 jaar, per aanbieder één bundel rond 20 GB. Aansluitkosten: bij alle drie € 0.</p>
+  <div class="ek-anders">
+    <h3>Heb je minder of meer internet nodig?</h3>
+    <p>Kies, en je ziet meteen wat je in 2 jaar betaalt.</p>
+    <div class="ek-keus"><a href="index.html#kies/p/sim/alle/24/weinig">Tot 15 GB</a><a href="index.html#kies/p/sim/alle/24/gemiddeld">16 tot 40 GB</a><a href="index.html#kies/p/sim/alle/24/veel">40 GB of meer</a><a href="index.html#kies/p/sim/alle/24/unlimited">Onbeperkt</a></div>
+  </div>
 
   <div class="uitgelicht">
     <h3>De laagste actieprijs is niet altijd de goedkoopste</h3>
