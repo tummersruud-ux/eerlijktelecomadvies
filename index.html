@@ -863,14 +863,14 @@ function subVraag(){
   return{id:'toestel',kop:'Met of zonder toestel?',sub:'',lijst:[
     {w:'zonder',t:'Zonder toestel',s:'Sim only: je houdt je eigen telefoon',ico:I.sim},
     {w:'los',t:'Met toestel, los gekocht',s:'Prijs per winkel. Daarna zoek je er een sim only bij',ico:I.tel},
-    {w:'abo',t:'Met toestel, samen met het abonnement',s:verl?'Verlengen met een nieuwe telefoon: zo werkt het per aanbieder':'Toestel en abonnement samen: wat betaal je in 2 jaar',ico:I.tel}]};
+    {w:'abo',t:'Met toestel, samen met het abonnement',s:'Kies een toestel: wat betaal je in 2 jaar, met abonnement of los',ico:I.tel}]};
 }
 // Waar de korte vragen op uitkomen: een keuze uit de oude lijst, een pagina, of null (dan komt er nog een vraag).
 function subEinde(){
   var r=SUB[0],t=SUB[1];
   if(t==='zonder')return{w:r==='verleng'?'verleng':'sim'};
   if(t==='los')return{w:'tel'};
-  if(t==='abo')return{href:r==='verleng'?'nummerbehoud-en-verlengen.html#toestel':'telefoon-met-abonnement.html'};
+  if(t==='abo')return{href:'telefoon-met-abonnement.html'};
   return null;
 }
 var PK={i:'Alleen internet',it:'Internet en tv',itb:'Internet, tv en vast bellen'};
