@@ -324,6 +324,14 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 .soc{display:flex;gap:2px;margin-left:-6px}.soc a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:var(--ink-soft)}.soc a:hover{color:var(--signal);background:var(--signal-tint)}
 @media (max-width:820px){.top .wrap{gap:4px 8px}.top .mark{order:1}.soc{order:2;margin-left:auto}.top .nav{order:3}}
 @media (max-width:349px),(min-width:821px) and (max-width:1010px){.soc{display:none}}
+/* 23-12-2026: wie en hoe */
+.van{display:flex;align-items:center;gap:10px;margin:14px 0 0;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
+.van svg{flex:none;width:32px;height:32px;padding:6px;border-radius:50%;background:var(--signal-tint,#E2F3EC);color:var(--signal);box-sizing:border-box}
+.van strong{color:var(--ink)}.van a{color:var(--signal);font-weight:600}
+.stappen-na{list-style:none;counter-reset:n;margin:14px 0;padding:0;display:grid;gap:10px}
+.stappen-na li{counter-increment:n;position:relative;padding:14px 16px 14px 58px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.stappen-na li::before{content:counter(n);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--signal);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+.stappen-na strong{display:block} .artikel h2[id]{scroll-margin-top:120px}
 /* /AUTO:STIJL */
 /* Verder lezen (11-12-2026, experiment E2 stap 2: gewone links voor Google) */
 .verder-lezen{margin:32px 0 8px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
@@ -363,6 +371,7 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 
   <h1>Beste telefoons van dit moment</h1>
 
+  <p class="van"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Een site van <strong>Ruud</strong>, 17 jaar ervaring in de telecom. <a href="over-ons.html#prijzen">Zo kijken wij prijzen na</a></span></p>
   <p class="meta">Oordelen van Tweakers, Tom's Guide, TechRadar en Trusted Reviews · prijzen bij Coolblue, bol, MediaMarkt en Amazon op 22 december 2026 · incl. btw</p>
   </div><figure><img src="fotos/telefoons.jpg" alt="Vrouw kijkt glimlachend op haar telefoon" width="800" height="534" loading="eager"></figure></div>
 
