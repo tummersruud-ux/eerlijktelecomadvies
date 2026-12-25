@@ -1364,6 +1364,9 @@ $('kiezen').addEventListener('input',function(e){if(e.target.id==='sh-nu'){nuWaa
 // ook als je van een andere pagina komt. 'spring' telt geen stap mee: dat doet alleen een eigen keuze in de hulp.
 var spring=/^#kies\//.test(location.hash);
 window.addEventListener('hashchange',function(){if(!bewogen)spring=true;teken()});
+// Aankomst (25-12-2026): wie via een link of advertentie meteen op een uitkomst binnenkomt, telt één keer als 'aankomst/<route>'.
+// Zo zien we of bezoekers de uitkomst krijgen, of dat het stuk achter # onderweg wegvalt. Geen cookies, geen persoonsgegevens.
+if(spring)window.addEventListener('load',function(){var S=lees(),g=window.goatcounter;if(!g||!g.count||!S.length||S.length<stappen(S).length)return;var r=S[0]==='z'?'zakelijk':(S[1]||'start');g.count({path:'aankomst/'+r,title:'Aankomst op uitkomst '+r,event:true})});
 teken();
 })();
 </script>
