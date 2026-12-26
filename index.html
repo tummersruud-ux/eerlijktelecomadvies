@@ -352,6 +352,14 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 /* Startknop 7-12-2026 (eigenaar "ja zet nieuwe knop online"): meteen zien wat we doen, hoe het werkt en waar je klikt */
 .hero .start-knop{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--signal);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:16px 26px;border-radius:12px;box-shadow:0 6px 18px rgba(11,110,91,.28)}
 .hero .start-knop:hover{background:#095443}
+/* directe keuzes op de homepage (26-12-2026) */
+.hero .dk-vraag{margin:20px 0 8px;font-family:var(--display);font-weight:800;font-size:21px;color:var(--ink)}
+.hero .dk{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:520px}
+.hero .dk a{display:flex;align-items:center;gap:14px;background:var(--signal);color:#fff;text-decoration:none;border-radius:16px;padding:13px 18px;min-height:62px;box-shadow:0 6px 18px rgba(11,110,91,.18)}
+.hero .dk a:hover,.hero .dk a:focus-visible{background:#095443}
+.hero .dk span{flex:1;min-width:0}.hero .dk b{display:block;font-size:19px;line-height:1.2}.hero .dk small{display:block;font-size:14.5px;line-height:1.35;color:#fff;margin-top:2px}
+.hero .dk i{font-style:normal;font-size:22px}.hero .dk svg{flex:none}
+.hero .dk-meer{margin:12px 0 0;font-size:15px;color:var(--ink-soft)}.hero .dk-meer a{color:var(--signal);font-weight:600;padding:6px 0;display:inline-block}
 .hero .zo-werkt{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:620px}
 .hero .zo-werkt li{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;line-height:1.35;color:var(--ink)}
 .hero .zo-werkt b{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--signal);color:var(--signal);display:grid;place-items:center;font-size:13.5px}
@@ -384,9 +392,9 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
       eerlijk<span>telecomadvies</span>
     </a>
     <nav class="nav">
-      <a href="index.html#kies/p/sim">Sim only</a>
-      <a href="index.html#kies/p/tel">Telefoons</a>
-      <a href="index.html#kies/p/thuis">Internet thuis</a>
+      <a href="sim-only.html">Sim only</a>
+      <a href="telefoons.html">Telefoons</a>
+      <a href="internet-thuis.html">Internet thuis</a>
       <a href="smartwatches.html">Smartwatches</a>
       <a href="telefoonabonnement-kind.html">Kinderen</a>
       <a href="verschillen-sim-only.html">Uitleg en tips</a>
@@ -402,13 +410,24 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
         <p class="eyebrow">Onafhankelijk · gratis · prijzen van de aanbieders zelf</p>
         <!-- BEWERK: kop en uitleg van de homepage (slogan 13-12-2026, Ruud: "Wij kijken verder dan de actieprijs. Jij kiest."). "Goedkoopste" altijd met de kring erbij ("uit onze vergelijking"). -->
         <h1>Wij kijken <em>verder dan de actieprijs</em>. Jij&nbsp;kiest.</h1>
-        <p class="lede">Sim only, een telefoon of internet thuis: wij rekenen uit wat je in 2&nbsp;jaar écht betaalt en zetten de goedkoopste uit onze vergelijking bovenaan.</p>
-        <a class="start-knop" href="#kiezen" data-goatcounter-click="home-start-knop">Kijk wat bij jou past <span aria-hidden="true">→</span></a>
+        <p class="lede">Wij rekenen uit wat je in 2&nbsp;jaar écht betaalt, met de goedkoopste uit onze vergelijking bovenaan.</p>
+        <!-- Directe keuzes (26-12-2026, proef "meer doorkliks"): zo sla je vier vragen over. Vanafprijzen vult het script van de keuzehulp in. -->
+        <p class="dk-vraag" id="dk-vraag">Wat zoek je?</p>
+        <ul class="dk" aria-labelledby="dk-vraag">
+          <li><a href="#kies/p/sim/alle/24" data-goatcounter-click="home-keuze/sim"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><rect x="9" y="11" width="6" height="6" rx="1"/></svg><span><b>Sim only</b><small data-vanaf="sim">2 tikken en je ziet de goedkoopste</small></span><i aria-hidden="true">→</i></a></li>
+          <li><a href="#kies/p/thuis" data-goatcounter-click="home-keuze/thuis"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a5.5 5.5 0 0 1 8 0"/><path d="M2 9.5a14.5 14.5 0 0 1 20 0"/><circle cx="12" cy="19" r="1"/></svg><span><b>Internet thuis</b><small data-vanaf="thuis">met of zonder tv</small></span><i aria-hidden="true">→</i></a></li>
+          <li><a href="#kies/p/tel" data-goatcounter-click="home-keuze/tel"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span><b>Telefoon</b><small data-vanaf="tel">prijs per winkel</small></span><i aria-hidden="true">→</i></a></li>
+        </ul>
+        <p class="dk-meer">Of: <a href="#kies/p/verleng" data-goatcounter-click="home-keuze/verleng">verlengen</a> · <a href="#kies/z" data-goatcounter-click="home-keuze/zakelijk">zakelijk</a> · <a href="telefoonabonnement-kind.html" data-goatcounter-click="home-keuze/kind">voor je kind</a></p>
 <!-- AUTO:BEWIJS (gemaakt door _bouw/maak.py uit data/prijzen.json; niet met de hand aanpassen) -->
       <div class="bewijs">
         <p class="bw-kop">€&nbsp;1 per maand als actie:</p>
         <p class="bw-rij"><span>hollandsnieuwe 20 GB</span><strong>€ 168 <small>in 2&nbsp;jaar</small></strong></p>
-        <p class="bw-noot">De actie duurt 6 maanden, daarna €&nbsp;9 per maand. Abonnement van 2&nbsp;jaar, nagekeken op 22 december 2026, uit onze vergelijking van 11 aanbieders.</p>
+        <p class="bw-noot">De actie duurt 6 maanden, daarna €&nbsp;9 per maand, zonder onbeperkt bellen.</p>
+        <p class="bw-kop" style="margin-top:12px">Goedkoper in 2&nbsp;jaar:</p>
+        <p class="bw-rij"><span>50+ Mobiel 25 GB</span><strong>€ 138 <small>in 2&nbsp;jaar</small></strong></p>
+        <p class="bw-noot">€&nbsp;2,50 per maand de eerste 12 maanden, daarna €&nbsp;9. De goedkoopste van 20 tot 30 GB uit onze vergelijking, met onbeperkt bellen.</p>
+        <p class="bw-noot">Abonnement van 2&nbsp;jaar, nagekeken op 22 december 2026, uit onze vergelijking van 11 aanbieders.</p>
       </div>
 <!-- /AUTO:BEWIJS -->
         <ol class="zo-werkt" aria-label="Zo werkt het">
@@ -1370,6 +1389,16 @@ window.addEventListener('hashchange',function(){if(!bewogen)spring=true;teken()}
 // Zo zien we of bezoekers de uitkomst krijgen, of dat het stuk achter # onderweg wegvalt. Geen cookies, geen persoonsgegevens.
 if(spring)window.addEventListener('load',function(){var S=lees(),g=window.goatcounter;if(!g||!g.count||!S.length||S.length<stappen(S).length)return;var r=S[0]==='z'?'zakelijk':(S[1]||'start');g.count({path:'aankomst/'+r,title:'Aankomst op uitkomst '+r,event:true})});
 teken();
+// Vanafprijzen bij de directe keuzes bovenaan de homepage (26-12-2026): zelfde som als de uitkomst, dus altijd gelijk.
+function zetVanaf(w,t){var e=document.querySelector('[data-vanaf="'+w+'"]');if(e&&t)e.textContent=t}
+(function(){
+  var b0=bel;bel='ja';var s=null;SIM.forEach(function(r){var k=reken(r,24);if(k&&(s===null||k.tot<s))s=k.tot});bel=b0;
+  if(s!==null)zetVanaf('sim','vanaf '+heel(s).replace(' ','\u00a0')+' in 2 jaar');
+  var p=null;TEL.forEach(function(t){var x=vanaf(t);if(x!==null&&(p===null||x<p))p=x});
+  if(p!==null)zetVanaf('tel','vanaf '+fmt(p).replace(' ','\u00a0')+' los');
+  var th=document.querySelector('.th-pk button[data-pk="i"] .th-vanaf');if(th&&!th.hidden)zetVanaf('thuis',th.textContent);
+})();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-lijst]');if(!a)return;e.preventDefault();var l=a.closest('.sh-winst').parentElement.querySelector('.kh-rij');if(l)l.scrollIntoView({behavior:'smooth',block:'center'})});
 })();
 </script>
       <p class="t-datum">Sim only nagekeken op 22 december 2026 bij de aanbieders zelf · telefoons op 22 december 2026 bij de winkels zelf · 11 aanbieders vergeleken · <a href="sim-only.html#weinig">Liever alle bundels op een rij? →</a></p>
