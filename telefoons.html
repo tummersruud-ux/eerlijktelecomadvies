@@ -236,6 +236,15 @@ a.simlink{display:block;margin-top:12px;font-weight:600;font-size:14.5px;color:v
 .afm-waarschuwing img{display:block;width:100%;height:auto}
 .afm-waarschuwing span{display:none}
 @media (max-width:820px){.afm-waarschuwing img{display:none}.afm-waarschuwing span{display:block;border:2px solid var(--ink);background:#fff;padding:9px 12px;font-weight:700;font-size:17px;text-align:center}}
+
+/* refurbished of nieuw (26-12-2026): op een telefoon per toestel een kaartje, zodat de prijzen in beeld staan */
+@media (max-width:640px){
+.rf-wrap table,.rf-wrap tbody{display:block;min-width:0;width:100%}.rf-wrap thead{display:none}
+.rf-wrap tr{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;padding:14px 16px;border-top:1px solid var(--line)}.rf-wrap tr:first-child{border-top:0}
+.rf-wrap td{display:block;padding:0;border:0;text-align:left;white-space:normal}.rf-wrap td:first-child,.rf-wrap .rf-ver{grid-column:1 / -1}
+.rf-wrap td[data-kop]::before{content:attr(data-kop);display:block;font-family:var(--body);font-size:12.5px;font-weight:400;color:var(--ink-soft)}
+.rf-wrap .rf-ver::before{display:inline!important;margin-right:8px}.rf-wrap .rf-ver strong{color:var(--signal)}
+}
 /* AUTO:STIJL (gemaakt door _bouw/maak.py; vriendelijke stijl 17-11-2026) */
 :root{--paper:#FBF8F3;--ink:#1D2A35;--ink-soft:#5B6874;--signal:#0F8A6C;--signal-tint:#E2F3EC;--line:#ECE6DC;--zon:#FFD66B;--mono:"IBM Plex Sans","Segoe UI",system-ui,sans-serif}
 body{background:var(--paper)}
@@ -424,8 +433,9 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 
   <div class="springen">
     <a href="#top">Boven € 600</a>
-    <a href="#midden">€ 350 tot € 600</a>
-    <a href="#budget">Tot € 350</a>
+    <a href="#midden">€ 400 tot € 600</a>
+    <a href="#budget">Tot € 400</a>
+    <a href="#refurbished">Refurbished of nieuw</a>
     <a href="#oplader">Oplader</a>
     <a href="#abonnement">Los of met abonnement</a>
     <a href="#afbetalen">Afbetalen</a>
@@ -688,7 +698,8 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
         <p class="tl-opslag"><a href="iphone-18-pro-max-kopen.html#opslag-256-gb">256 GB € 1.460</a> <a href="iphone-18-pro-max-kopen.html#opslag-512-gb">512 GB € 1.689</a> <a href="iphone-18-pro-max-kopen.html#opslag-1-tb">1 TB € 2.399</a> <a href="iphone-18-pro-max-kopen.html#opslag-2-tb">2 TB € 2.935</a></p>
       </div>
       <div class="tl-knop"><p class="tl-prijs">vanaf € 1.460<small>256 GB bij bol</small></p><a class="go" href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-18-pro-max-256gb-bordeauxrood%2F9300000386857683%2F&amp;f=txl&amp;subid=telefoons-alle&amp;name=iphone-18-pro-max" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">Bekijk bij bol →</a></div>
-    </div>\n  </div>
+    </div>
+  </div>
 
   <h2 id="midden">€ 400 tot € 600</h2>
   <p>Vaak bijna net zo goed als een topmodel voor dagelijks gebruik. Je levert vooral in op de extra camera's en luxe.</p>
@@ -809,7 +820,8 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
         <p class="tl-opslag"><a href="pixel-10-kopen.html#opslag-128-gb">128 GB € 575</a> <a href="pixel-10-kopen.html#opslag-256-gb">256 GB € 719</a></p>
       </div>
       <div class="tl-knop"><p class="tl-prijs">vanaf € 575<small>128 GB bij Coolblue</small></p><a class="go" href="https://www.awin1.com/cread.php?awinmid=85161&amp;awinaffid=3154728&amp;clickref=telefoons-alle&amp;ued=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F969259%2Fgoogle-pixel-10-128gb-zwart-5g.html" rel="sponsored nofollow noopener" target="_blank" data-aff="Coolblue">Bekijk bij Coolblue →</a></div>
-    </div>\n  </div>
+    </div>
+  </div>
 
   <h2 id="budget">Tot € 400</h2>
   <p>Genoeg voor appen, foto's en video kijken. Let op hoe lang een toestel updates krijgt.</p>
@@ -878,7 +890,63 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
         <p class="tl-opslag"><a href="galaxy-a57-kopen.html#opslag-128-gb">128 GB € 379,99</a> <a href="galaxy-a57-kopen.html#opslag-256-gb">256 GB € 439</a> <a href="galaxy-a57-kopen.html#opslag-512-gb">512 GB € 658</a></p>
       </div>
       <div class="tl-knop"><p class="tl-prijs">vanaf € 379,99<small>128 GB bij bol</small></p><a class="go" href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fsamsung-galaxy-a57-5g-128gb-awesome-navy%2F9300000271094372%2F&amp;f=txl&amp;subid=telefoons-alle&amp;name=galaxy-a57" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">Bekijk bij bol →</a></div>
-    </div>\n  </div>
+    </div>
+  </div>
+
+  <h2 id="refurbished">Refurbished iPhone of nieuw: wat scheelt het?</h2>
+  <p>Van €&nbsp;70 tot €&nbsp;276 bij Coolblue, voor de modellen die wij op 26 december 2026 naast elkaar legden. Refurbished is een gebruikt toestel dat is nagekeken en opgeknapt. We vergelijken hetzelfde model met dezelfde opslag: refurbished bij Coolblue tegen de laagste nieuwprijs bij bol, Coolblue, MediaMarkt en Amazon. Bij bol is refurbished soms goedkoper, maar daar verkopen andere winkels en verschilt de staat per verkoper. Kijk ook verder dan één winkel: bij Coolblue zelf scheelt de iPhone 17 (256 GB) €&nbsp;200, maar nieuw is hij bij bol goedkoper. Dan blijft er €&nbsp;70 verschil over.</p>
+  <div class="tablewrap rf-wrap">
+    <table>
+      <thead><tr><th>Toestel</th><th>Refurbished</th><th>Goedkoopst nieuw</th><th>Verschil</th></tr></thead>
+      <tbody>
+          <tr>
+            <td><strong>iPhone 16e</strong> 512 GB<span class="netwerk">zo goed als nieuw, nieuwe batterij</span></td>
+            <td class="num" data-kop="Refurbished"><strong>€&nbsp;649</strong><span class="netwerk"><a href="https://www.awin1.com/cread.php?awinmid=85161&amp;awinaffid=3154728&amp;clickref=refurbished&amp;ued=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F988101%2Frefurbished-iphone-16e-512gb-zwart-zo-goed-als-nieuw.html" rel="sponsored nofollow noopener" target="_blank" data-aff="Coolblue">Bekijk bij Coolblue</a></span><span class="netwerk">of bij <a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-16e-512gb-wit%2F9300000225864505%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-16e" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">bol vanaf €&nbsp;686,21</a></span></td>
+            <td class="num" data-kop="Goedkoopst nieuw">€&nbsp;798,53<span class="netwerk"><a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-16e-512gb-wit%2F9300000225864505%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-16e" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">Bekijk bij bol</a></span><span class="netwerk">verkoop door een partner van bol</span></td>
+            <td class="num rf-ver" data-kop="Verschil"><strong>€&nbsp;150</strong></td>
+          </tr>
+          <tr>
+            <td><strong>iPhone 17</strong> 256 GB<span class="netwerk">zo goed als nieuw, batterijconditie 100%</span></td>
+            <td class="num" data-kop="Refurbished"><strong>€&nbsp;899</strong><span class="netwerk"><a href="https://www.awin1.com/cread.php?awinmid=85161&amp;awinaffid=3154728&amp;clickref=refurbished&amp;ued=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F987338%2Frefurbished-iphone-17-256gb-zwart-zo-goed-als-nieuw.html" rel="sponsored nofollow noopener" target="_blank" data-aff="Coolblue">Bekijk bij Coolblue</a></span><span class="netwerk">of bij <a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-256gb-zwart%2F9300000240171936%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">bol vanaf €&nbsp;820,21</a></span></td>
+            <td class="num" data-kop="Goedkoopst nieuw">€&nbsp;969<span class="netwerk"><a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-256gb-white%2F9300000441501686%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">Bekijk bij bol</a></span><span class="netwerk">verkoop door een partner van bol</span></td>
+            <td class="num rf-ver" data-kop="Verschil"><strong>€&nbsp;70</strong></td>
+          </tr>
+          <tr>
+            <td><strong>iPhone 17</strong> 512 GB<span class="netwerk">zo goed als nieuw, batterijconditie 100%</span></td>
+            <td class="num" data-kop="Refurbished"><strong>€&nbsp;999</strong><span class="netwerk"><a href="https://www.awin1.com/cread.php?awinmid=85161&amp;awinaffid=3154728&amp;clickref=refurbished&amp;ued=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F971343%2Frefurbished-iphone-17-512gb-wit-zo-goed-als-nieuw.html" rel="sponsored nofollow noopener" target="_blank" data-aff="Coolblue">Bekijk bij Coolblue</a></span><span class="netwerk">of bij <a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-512gb-black%2F9300000240171944%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">bol vanaf €&nbsp;908,78</a></span></td>
+            <td class="num" data-kop="Goedkoopst nieuw">€&nbsp;1.149<span class="netwerk"><a href="https://www.mediamarkt.nl/nl/product/_apple-iphone-17-5g-512-gb-mist-blue-1890782.html" rel="nofollow noopener" target="_blank" data-aff="MediaMarkt">Bekijk bij MediaMarkt</a></span></td>
+            <td class="num rf-ver" data-kop="Verschil"><strong>€&nbsp;150</strong></td>
+          </tr>
+          <tr>
+            <td><strong>iPhone 17 Pro</strong> 256 GB<span class="netwerk">licht gebruikt, batterijconditie 100%</span></td>
+            <td class="num" data-kop="Refurbished"><strong>€&nbsp;1.069</strong><span class="netwerk"><a href="https://www.awin1.com/cread.php?awinmid=85161&amp;awinaffid=3154728&amp;clickref=refurbished&amp;ued=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F971355%2Frefurbished-iphone-17-pro-256gb-oranje-licht-gebruikt.html" rel="sponsored nofollow noopener" target="_blank" data-aff="Coolblue">Bekijk bij Coolblue</a></span><span class="netwerk">of bij <a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-pro-256gb-zilver%2F9300000240171871%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17-pro" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">bol vanaf €&nbsp;939</a></span></td>
+            <td class="num" data-kop="Goedkoopst nieuw">€&nbsp;1.249<span class="netwerk"><a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-pro-256gb-oranje%2F9300000240171763%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17-pro" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">Bekijk bij bol</a></span><span class="netwerk">verkoop door een partner van bol</span></td>
+            <td class="num rf-ver" data-kop="Verschil"><strong>€&nbsp;180</strong></td>
+          </tr>
+          <tr>
+            <td><strong>iPhone 17 Pro Max</strong> 256 GB<span class="netwerk">zo goed als nieuw, batterijconditie 100%</span></td>
+            <td class="num" data-kop="Refurbished"><strong>€&nbsp;1.099</strong><span class="netwerk"><a href="https://www.awin1.com/cread.php?awinmid=85161&amp;awinaffid=3154728&amp;clickref=refurbished&amp;ued=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F987354%2Frefurbished-iphone-17-pro-max-256gb-oranje-zo-goed-als-nieuw.html" rel="sponsored nofollow noopener" target="_blank" data-aff="Coolblue">Bekijk bij Coolblue</a></span><span class="netwerk">of bij <a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-pro-max-256gb-cosmic-orange%2F9300000240171924%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17-pro-max" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">bol vanaf €&nbsp;1.049</a></span></td>
+            <td class="num" data-kop="Goedkoopst nieuw">€&nbsp;1.229<span class="netwerk"><a href="https://www.mediamarkt.nl/nl/product/_apple-iphone-17-pro-max-5g-256-gb-cosmic-orange-1890795.html" rel="nofollow noopener" target="_blank" data-aff="MediaMarkt">Bekijk bij MediaMarkt</a></span></td>
+            <td class="num rf-ver" data-kop="Verschil"><strong>€&nbsp;130</strong></td>
+          </tr>
+          <tr>
+            <td><strong>iPhone 17 Pro Max</strong> 512 GB<span class="netwerk">zo goed als nieuw, batterijconditie 100%</span></td>
+            <td class="num" data-kop="Refurbished"><strong>€&nbsp;1.199</strong><span class="netwerk"><a href="https://www.awin1.com/cread.php?awinmid=85161&amp;awinaffid=3154728&amp;clickref=refurbished&amp;ued=https%3A%2F%2Fwww.coolblue.nl%2Fproduct%2F987357%2Frefurbished-iphone-17-pro-max-512gb-oranje-zo-goed-als-nieuw.html" rel="sponsored nofollow noopener" target="_blank" data-aff="Coolblue">Bekijk bij Coolblue</a></span><span class="netwerk">of bij <a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-pro-max-512gb-deep-blue%2F9300000240171935%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17-pro-max" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">bol vanaf €&nbsp;1.089</a></span></td>
+            <td class="num" data-kop="Goedkoopst nieuw">€&nbsp;1.474,99<span class="netwerk"><a href="https://partner.bol.com/click/click?&amp;t=url&amp;s=1559809&amp;url=https%3A%2F%2Fwww.bol.com%2Fnl%2Fnl%2Fp%2Fapple-iphone-17-pro-max-512gb-cosmic-orange%2F9300000240171834%2F&amp;f=txl&amp;subid=refurbished&amp;name=iphone-17-pro-max" rel="sponsored nofollow noopener" target="_blank" data-aff="bol">Bekijk bij bol</a></span><span class="netwerk">verkoop door een partner van bol</span></td>
+            <td class="num rf-ver" data-kop="Verschil"><strong>€&nbsp;276</strong></td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Een ouder model kan refurbished duurder zijn dan een nieuw, eenvoudiger model.</strong> De iPhone 16 (128 GB) kost refurbished €&nbsp;639 (licht gebruikt) of €&nbsp;729 (zo goed als nieuw) bij Coolblue en €&nbsp;839 bij <a href="https://www.apple.com/nl/shop/refurbished/iphone" rel="noopener" target="_blank">Apple zelf</a>. Een nieuwe iPhone 16e (128 GB) kost €&nbsp;699.</p>
+  <h3>Hier kun je op letten</h3>
+  <ul>
+    <li><strong>Batterij.</strong> Coolblue belooft een batterijconditie van <a href="https://www.coolblue.nl/advies/wat-is-een-goede-batterijconditie-van-een-refurbished-iphone.html" rel="noopener" target="_blank">minstens 85%</a>; per toestel staat erbij of er een nieuwe batterij in zit. Apple zet er <a href="https://www.apple.com/nl/shop/refurbished/about" rel="noopener" target="_blank">altijd een nieuwe batterij en behuizing</a> in.</li>
+    <li><strong>Garantie.</strong> Coolblue geeft <a href="https://www.coolblue.nl/advies/wat-is-de-garantie-van-een-refurbished-iphone.html" rel="noopener" target="_blank">2 jaar garantie</a>, net als op een nieuw toestel. Apple geeft zelf 1 jaar en wijst daarnaast op de wettelijke garantie.</li>
+    <li><strong>Krassen.</strong> "Zo goed als nieuw" heeft hooguit een klein krasje, "licht gebruikt" zichtbare krasjes en "zichtbaar gebruikt" diepere krassen.</li>
+    <li><strong>Updates.</strong> Coolblue verwacht de laatste grote update voor de iPhone 15 in 2029, voor de iPhone 16 in 2030 en voor de iPhone 17 <a href="https://www.coolblue.nl/advies/hoe-lang-krijgt-jouw-refurbished-iphone-nog-ios-updates.html" rel="noopener" target="_blank">in 2031</a>. Dat is een verwachting, geen belofte van Apple.</li>
+  </ul>
+  <p class="uitleg-kort">Prijzen van de winkels zelf op 26 december 2026, incl. btw, goedkoopste kleur die leverbaar was. Het verschil is de nieuwprijs min de prijs bij Coolblue, want daar weten we in welke staat het toestel is. Bij bol hebben we staat, batterij en garantie per verkoper niet nagekeken; lees ze op de productpagina. Van refurbished toestellen zijn er vaak maar een paar, dus prijs en voorraad wisselen snel. Andere winkels met refurbished toestellen hebben we niet vergeleken. Zelf testen doen we niet.</p>
 
   <h2 id="oplader">Geen oplader in de doos: deze lader past</h2>
   <p>Bij de uitgelichte telefoons op deze pagina zit volgens de fabrikant geen oplader in de doos, alleen een kabel. Het gaat om de iPhone 17 en iPhone 18 Pro Max, de Galaxy S26 Ultra en Galaxy A57, de Pixel 10a en de Xiaomi 17T. Een lader die je al hebt kan ook werken, maar dan laadt de telefoon mogelijk langzamer. Hieronder per merk de lader die de fabrikant zelf noemt, met de prijs per winkel.</p>
