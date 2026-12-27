@@ -417,9 +417,9 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 @media (max-width:349px),(min-width:821px) and (max-width:1010px){.soc{display:none}}
 @media (max-width:389px){.soc a:nth-child(4){display:none}}
 /* 23-12-2026: wie en hoe */
-.van{display:flex;align-items:center;gap:10px;margin:14px 0 0;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
-.van svg{flex:none;width:32px;height:32px;padding:6px;border-radius:50%;background:var(--signal-tint,#E2F3EC);color:var(--signal);box-sizing:border-box}
-.van strong{color:var(--ink)}.van a{color:var(--signal);font-weight:600}
+.belofte{margin:14px 0 0;font-size:1.06rem;line-height:1.45;font-weight:600;color:var(--ink)}
+.belofte+.meta{margin-top:6px}
+.paginakop .meta a{color:var(--signal);font-weight:600}
 .stappen-na{list-style:none;counter-reset:n;margin:14px 0;padding:0;display:grid;gap:10px}
 .stappen-na li{counter-increment:n;position:relative;padding:14px 16px 14px 58px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
 .stappen-na li::before{content:counter(n);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--signal);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
@@ -463,8 +463,8 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 
   <h1>Goedkoopste sim only</h1>
 
-  <p class="van"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Een site van <strong>Ruud</strong>, 17 jaar ervaring in de telecom. <a href="over-ons.html#prijzen">Zo kijken wij prijzen na</a></span></p>
-  <p class="meta">Nagekeken op 22 december 2026 bij de aanbieders zelf · 2 jaar · incl. btw · 11 aanbieders vergeleken</p>
+  <p class="belofte">De goedkoopste staat bovenaan, ook als wij er niets aan verdienen.</p>
+  <p class="meta">Prijzen incl. btw, op 22 december 2026 nagekeken bij de aanbieders zelf. <a href="over-ons.html#prijzen">Zo doen we dat</a></p>
   </div><figure><img src="fotos/sim-only.jpg" alt="Vrouw kijkt glimlachend op haar telefoon" width="800" height="534" loading="eager"></figure></div>
 
   <div class="kort" id="kort">
@@ -696,7 +696,7 @@ if(h.get('keuze')){var bk=document.querySelector('.kh-knoppen button[data-groep=
     </div>
     <div class="kaartje">
       <svg class="sim met-logo" viewBox="0 0 170 108" height="100" role="img" aria-label="Getekende simkaart met het logo van Odido: Onbeperkt, Odido-netwerk"><path d="M10 2h126l32 32v64a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V10a8 8 0 0 1 8-8z" fill="#fff" stroke="#6A3FD0" stroke-width="3"/><path d="M136 2v24a8 8 0 0 0 8 8h24" fill="none" stroke="#6A3FD0" stroke-width="2" opacity=".35"/><rect x="16" y="18" width="34" height="27" rx="5" fill="#E2C36B" stroke="#B8933A" stroke-width="1.5"/><path d="M16 31.5h34M27 18v27M39 18v27" stroke="#B8933A" stroke-width="1.2"/><image href="img/logo/odido.png" x="58" y="12" width="74" height="40" preserveAspectRatio="xMinYMid meet"/><text x="16" y="88" style="font-family:'Bricolage Grotesque',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em" fill="#16212B">Onbeperkt</text></svg>
-      <p class="plek">Goedkoopste snelle unlimited</p>
+      <p class="plek">Goedkoopste snelle unlimited met onbeperkt bellen</p>
       <h3>Odido <span>Unlimited Basis</span></h3>
       <p class="prijs">€ 720<small> in 2 jaar</small></p>
       <p class="gem">gemiddeld € 30,00 per maand</p>

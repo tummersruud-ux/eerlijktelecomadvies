@@ -362,14 +362,20 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 @media (max-width:349px),(min-width:821px) and (max-width:1010px){.soc{display:none}}
 @media (max-width:389px){.soc a:nth-child(4){display:none}}
 /* 23-12-2026: wie en hoe */
-.van{display:flex;align-items:center;gap:10px;margin:14px 0 0;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
-.van svg{flex:none;width:32px;height:32px;padding:6px;border-radius:50%;background:var(--signal-tint,#E2F3EC);color:var(--signal);box-sizing:border-box}
-.van strong{color:var(--ink)}.van a{color:var(--signal);font-weight:600}
+.belofte{margin:14px 0 0;font-size:1.06rem;line-height:1.45;font-weight:600;color:var(--ink)}
+.belofte+.meta{margin-top:6px}
+.paginakop .meta a{color:var(--signal);font-weight:600}
 .stappen-na{list-style:none;counter-reset:n;margin:14px 0;padding:0;display:grid;gap:10px}
 .stappen-na li{counter-increment:n;position:relative;padding:14px 16px 14px 58px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
 .stappen-na li::before{content:counter(n);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--signal);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
 .stappen-na strong{display:block} .artikel h2[id]{scroll-margin-top:120px}
 /* /AUTO:STIJL */
+/* Verder lezen (11-12-2026, experiment E2 stap 2: gewone links voor Google) */
+.verder-lezen{margin:32px 0 8px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.verder-lezen .vl-kop{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 6px}
+.verder-lezen ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px}
+.verder-lezen a{display:block;padding:8px 0;color:var(--signal);font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:rgba(11,110,91,.35);text-underline-offset:3px}
+@media (max-width:820px){.verder-lezen ul{grid-template-columns:1fr}.verder-lezen a{padding:10px 0}}
 </style>
 <!-- teller -->
 <script data-goatcounter="https://eerlijktelecomadvies.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -619,6 +625,16 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
   <p>KPN heeft nu geen actieprijs op de bundels die wij vergelijken: je betaalt vanaf de eerste maand de normale prijs, ook in het tweede jaar (tenzij KPN de prijs zelf aanpast).</p>
 
   <p class="uitleg-kort">Prijzen nagekeken op 22 december 2026, het netwerk op 17 november 2026, op <a href="https://www.kpn.com/mobiel-abonnement/sim-only" rel="nofollow noopener" target="_blank">kpn.com</a>, inclusief btw. "Goedkoopste" betekent: van de 11 aanbieders die wij vergelijken. Staat bij een actie niet hoe lang die geldt, dan rekenen we met de normale prijs. Prijzen veranderen vaak; kijk vóór je overstapt altijd de actuele prijs na bij KPN. De volgorde is altijd op prijs. Zie ons <a href="affiliate-beleid.html">affiliate-beleid</a>.</p>
+  <!-- BEWERK: blok 'Verder lezen' (11-12-2026, experiment E2 stap 2): gewone tekstlinks naar verwante pagina's -->
+  <nav class="verder-lezen" aria-label="Verder lezen">
+    <p class="vl-kop">Verder lezen</p>
+    <ul>
+      <li><a href="sim-only.html">Sim only vergelijken over 2 jaar</a></li>
+      <li><a href="zakelijk-sim-only.html">Zakelijk sim only voor zzp en eigen bedrijf</a></li>
+      <li><a href="op-welk-netwerk-zit.html">Op welk netwerk zit jouw aanbieder?</a></li>
+      <li><a href="nummerbehoud-en-verlengen.html">Overstappen met je eigen nummer, of verlengen?</a></li>
+    </ul>
+  </nav>
 </article>
 
 <footer>
