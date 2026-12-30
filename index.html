@@ -736,6 +736,10 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 .sh-topwie{font-size:18px;line-height:1.25}
 .sh-topprijs{font-family:var(--display);font-weight:800;font-size:24px;line-height:1.15}
 .sh-winst .go{padding:12px 20px;font-size:16px;text-align:center}
+.sh-topmnd{font-size:15px;line-height:1.4;color:var(--ink);margin-top:3px}
+.sh-zeker{flex:1 1 100%;list-style:none;margin:0;padding:0;display:grid;gap:3px;font-size:14px;line-height:1.4;color:var(--ink)}
+.sh-zeker li::before{content:"✓";color:var(--signal);font-weight:700;margin-right:7px}
+.sh-naarlijst{flex:1 1 100%;font-size:15px;font-weight:600;color:var(--signal)}
 @media (max-width:560px){.sh-winst .go{flex:1 1 100%}}
 
 .hero .sh{margin-top:52px}.hero .kh .naar{display:block;font-size:11px;color:var(--ink-soft);margin-top:5px;text-align:right}@media (max-width:820px){.hero .sh{margin-top:28px}.hero .kh .naar{text-align:left}}</style>
@@ -1118,15 +1122,18 @@ function rij(x,nr,lt){
     +'<span class="naar">naar '+esc(r.url.split('//')[1].split('/')[0].replace('www.',''))+'</span></div></div>';
 }
 // De goedkoopste meteen bovenaan met een knop (Ruud 23-12-2026: "Ja, zet hem hoger"): op een telefoon stond de eerste knop buiten beeld.
-function topHtml(x,lt){
+function topHtml(x,lt,aantal){
   var r=x.r,k=x.k,wat=lt===1?eur(k.normaal)+' per maand':heel(k.tot)+' '+termijn(lt),l=[];
   if(k.bel!=='onbeperkt')l.push(k.bel+' bellen');
   if(r.gb===-1&&r.snel&&r.traag)l.push('tot '+r.snel);
   if(k.noot)l.push(k.noot);
   return '<div class="sh-winst"><div><span class="sh-toplab">Goedkoopste uit onze vergelijking</span><b class="sh-topwie">'+esc(r.a)+' '+esc(r.n)+'</b><span class="sh-topprijs">'+wat.replace('€ ','€&nbsp;')+'</span>'
+    +(lt!==1?'<span class="sh-topmnd">'+prijsTekst(r,k,lt)+'</span>':'')
     +(l.length?'<span class="kh-letop">Let op: '+esc(l.join(' · '))+'</span>':'')
     +(lt!==24?'<span class="sh-kies">Kies daar zelf '+(lt===12?'1 jaar':'maandelijks opzegbaar')+'</span>':'')+'</div>'
-    +'<a class="go" href="'+esc(r.href||r.url)+'" rel="'+esc(r.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(r.a)+'">Naar '+esc(r.a)+' →</a></div>';
+    +'<a class="go" href="'+esc(r.href||r.url)+'" rel="'+esc(r.rel||'nofollow noopener')+'" target="_blank" data-aff="'+esc(r.a)+'">Bekijk bij '+esc(r.a)+' →</a>'
+    +'<ul class="sh-zeker"><li>Je kunt je nummer meenemen</li><li>Je sluit af bij '+esc(r.a)+' zelf; via ons betaal je niets extra</li></ul>'
+    +(aantal>1?'<a class="sh-naarlijst" href="#sh-lijst" data-lijst="1">Of vergelijk alle '+aantal+' bundels ↓</a>':'')+'</div>';
 }
 function lijstHtml(xs,lt){return xs.map(function(x,i){return rij(x,i+1,lt)}).join('')}
 function termijn(lt){return lt===24?'in 2 jaar':'in 1 jaar'}
@@ -1140,7 +1147,7 @@ function simUit(S){
   metTel=!!(TELKEUS&&!verl);
   var h='<h2 tabindex="-1">'+(verl?'Verlengen bij '+esc(naam):'Wat je echt betaalt'+(lt===1?' per maand':' '+termijn(lt)))+'</h2>'
     +'<p class="kh-sub">Sim only · '+esc(LT[lt])+' · '+esc(INFO.gb[g])+'. Prijzen nagekeken op '+esc(INFO.datum)+' op de sites van de aanbieders zelf, met btw.</p>'
-    +(pref==='alle'&&!verl&&rs.length?topHtml(rs[0],lt):'')
+    +(pref==='alle'&&!verl&&rs.length?topHtml(rs[0],lt,rs.length):'')
     +'<p class="sh-bel">'+(bel==='ja'?'Je ziet bundels met onbeperkt bellen. <button type="button" data-bel="nee">Bel je weinig? Toon ook bundels met minder minuten</button>':'Je ziet ook bundels met een vast aantal belminuten. <button type="button" data-bel="ja">Toon alleen onbeperkt bellen</button>')+'</p>'
     +'<div class="sh-reken"><label for="sh-nu">Wat betaal je nu per maand?</label> <input id="sh-nu" inputmode="decimal" placeholder="bijv. 25" autocomplete="off" value="'+esc(nuWaarde)+'"><p id="sh-nu-uit" aria-live="polite"></p></div>'
     +'<p class="sh-bel"><button type="button" id="sh-buiten" aria-expanded="'+buiten+'">'+(buiten?'Verberg het buitenland':'✈️ Vaak buiten Europa? Zie wat elke aanbieder daar biedt')+'</button></p>'+(buiten?buitenHtml():'');
