@@ -382,6 +382,16 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 .hero .begin-hier a{display:block;padding:8px 0;color:var(--signal);font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:rgba(11,110,91,.35);text-underline-offset:3px}
 @media (hover:hover){.hero .begin-hier a:hover{text-decoration-color:currentColor}}
 @media (max-width:820px){.hero .begin-hier ul{grid-template-columns:1fr}.hero .begin-hier a{padding:10px 0}}
+/* Bovenkant op een groot scherm (31-12-2026, Ruud: "rechts is een heel leeg vak"): foto naast de kop, de rest eronder in twee kolommen, links over de volle breedte. Op de telefoon blijft de volgorde gelijk. */
+@media (min-width:821px){.hero-top{align-items:start;gap:0 56px}
+.ht-kop,.ht-bewijs{grid-column:1}.ht-kop,.hero-top .foto-blok{grid-row:1}.ht-bewijs,.ht-werkt{grid-row:2}
+.hero-top .foto-blok,.ht-werkt{grid-column:2}.hero-top .foto-blok{margin-bottom:135px}
+.ht-begin{grid-column:1/-1;grid-row:3}
+.ht-bewijs .bewijs{max-width:520px}.ht-werkt{align-self:center;padding-top:18px}
+.ht-werkt .zo-werkt{grid-template-columns:1fr;gap:16px;margin-top:0}.ht-werkt .zo-werkt li{font-size:17px;align-items:center}
+.ht-begin .begin-hier{margin-top:30px}.ht-begin .begin-hier ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1280px){.ht-werkt{margin-left:14px}} @media (min-width:821px) and (max-width:1279px){.hero-top .foto-blok .vb{left:-32px;width:calc(100% + 32px)}} .foto-blok .vb-rij strong{white-space:nowrap}
+@media (max-width:820px){.hero-top{gap:0}.hero-top .foto-blok{margin-top:26px}}
 </style>
 </head>
 <body>
@@ -407,7 +417,7 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
 <div class="hero">
   <div class="wrap">
     <div class="hero-top">
-      <div>
+      <div class="ht-kop">
         <p class="eyebrow">Vergelijkingssite · gratis · goedkoopste bovenaan</p>
         <!-- BEWERK: kop en uitleg van de homepage (slogan 13-12-2026, Ruud: "Wij kijken verder dan de actieprijs. Jij kiest."). "Goedkoopste" altijd met de kring erbij ("uit onze vergelijking"). -->
         <h1>Wij kijken <em>verder dan de actieprijs</em>. Jij&nbsp;kiest.</h1>
@@ -420,6 +430,8 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
           <li><a href="#kies/p/tel" data-goatcounter-click="home-keuze/tel"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span><b>Telefoon</b><small data-vanaf="tel">prijs per winkel</small></span><i aria-hidden="true">→</i></a></li>
         </ul>
         <p class="dk-meer">Of: <a href="#kies/p/verleng" data-goatcounter-click="home-keuze/verleng">verlengen</a> · <a href="#kies/z" data-goatcounter-click="home-keuze/zakelijk">zakelijk</a> · <a href="telefoonabonnement-kind.html" data-goatcounter-click="home-keuze/kind">voor je kind</a></p>
+      </div>
+      <div class="ht-bewijs">
 <!-- AUTO:BEWIJS (gemaakt door _bouw/maak.py uit data/prijzen.json; niet met de hand aanpassen) -->
       <div class="bewijs">
         <p class="bw-kop">€&nbsp;1 per maand als actie:</p>
@@ -431,12 +443,16 @@ td a.go{white-space:nowrap;font-size:14px;padding:10px 12px}
         <p class="bw-noot">Abonnement van 2&nbsp;jaar, nagekeken op 29 december 2026, uit onze vergelijking van 11 aanbieders.</p>
       </div>
 <!-- /AUTO:BEWIJS -->
+      </div>
+      <div class="ht-werkt">
         <ol class="zo-werkt" aria-label="Zo werkt het">
           <li><b>1</b><span>Vertel wat je zoekt</span></li>
           <li><b>2</b><span>Wij rekenen 2 jaar mee, ook de prijs na de actie</span></li>
           <li><b>3</b><span>Je sluit af bij de aanbieder of winkel zelf</span></li>
         </ol>
         <p class="eerlijk">De volgorde is altijd op prijs, nooit op wat wij verdienen. <a href="affiliate-beleid.html">Zo verdienen wij</a></p>
+      </div>
+      <div class="ht-begin">
         <!-- BEWERK: blok 'Begin hier' (10-12-2026, experiment E2): gewone tekstlinks naar de hoofdpagina's -->
         <nav class="begin-hier" aria-label="Begin hier">
           <p class="bh-kop">Of begin hier</p>
